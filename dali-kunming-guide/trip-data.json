@@ -1,0 +1,898 @@
+{
+  "page": {
+    "title": "大理昆明 6 日游",
+    "htmlTitle": "大理昆明 6 日游｜Amber的漂流日记",
+    "description": "大理古城、苍山、沙溪、洱海和昆明的六日游路线参考。",
+    "eyebrow": "Dali & Kunming · 六日路线参考",
+    "heroTitle": "大理 · 昆明 6 日游",
+    "heroCopy": "住进大理古城，上苍山吃斋饭，去沙溪逛老街。在洱海边等一场日出，再坐动车到昆明，逛斗南花市，看滇池落日。",
+    "heroImage": "assets/erhai-sunrise.jpg",
+    "heroAlt": "清晨的洱海，海鸥从金色的湖面上飞过",
+    "notice": "公开版 · 景点、玩法、交通为路线参考，具体班次与开放时间请按出行日期查询。",
+    "footer": "大理 · 昆明旅行攻略　公开分享版",
+    "mapTitle": "从洱海到滇池",
+    "mapLead": "点图上的景点看照片和玩法。切换到分区地图，可以查看景点和公共交通点的位置。",
+    "itineraryTitle": "每日行程",
+    "itineraryLead": "六日路线按推荐游玩顺序排列，实际出行时间请自行安排。",
+    "stayKicker": "Where to Stay",
+    "stayTitle": "住宿区域参考",
+    "stayLead": "可按游玩路线选择古城、洱海西岸或昆明市区住宿。",
+    "foodKicker": "Local Eats",
+    "foodTitle": "在大理和沙溪吃什么",
+    "foodLead": "古城晚饭去北门，苍山午饭吃斋，沙溪的三家小店留着到街上再挑。",
+    "prepKicker": "Trip Checklist",
+    "prepTitle": "出发与换乘清单",
+    "prepLead": "出行前按需要核对公共交通与景区信息，勾选进度保存在当前浏览器。",
+    "defaultSelectedSpotId": "pagodas",
+    "defaultFromId": "dali_station",
+    "defaultToId": "kunming_south",
+    "timeZone": "Asia/Shanghai"
+  },
+  "heroStats": [
+    {
+      "value": "6 天 5 晚",
+      "label": "大理 · 昆明"
+    },
+    {
+      "value": "古城 / 苍山",
+      "label": "人文与山林"
+    },
+    {
+      "value": "沙溪 / 洱海",
+      "label": "古镇与湖光"
+    },
+    {
+      "value": "斗南 / 滇池",
+      "label": "鲜花与海鸥"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "date": "",
+      "weekday": "",
+      "title": "抵达大理，三塔与古城",
+      "base": "大理古城",
+      "lat": 25.694,
+      "lng": 100.161,
+      "sunrise": "按日期查询",
+      "sunset": "按日期查询",
+      "alerts": [
+        "出发前确认三塔开放和景区车时间"
+      ],
+      "transport": "抵达大理后前往古城",
+      "timeline": [
+        [
+          "抵达",
+          "到达大理后前往古城，先休息。"
+        ],
+        [
+          "午后",
+          "崇圣寺三塔，视开放时间坐景区车上山，下山慢慢逛。",
+          "pagodas"
+        ],
+        [
+          "晚饭",
+          "北门菜市场，边走边找小吃。",
+          "market"
+        ],
+        [
+          "饭后",
+          "散步逛大理古城。",
+          "oldtown"
+        ]
+      ]
+    },
+    {
+      "day": 2,
+      "date": "",
+      "weekday": "",
+      "title": "苍山上的两座寺院",
+      "base": "大理古城",
+      "lat": 25.6463,
+      "lng": 100.1637,
+      "sunrise": "按日期查询",
+      "sunset": "按日期查询",
+      "alerts": [
+        "确认供斋时间、索道上行与下行末班"
+      ],
+      "transport": "感通片区 → 中和索道",
+      "timeline": [
+        [
+          "上午",
+          "到苍山感通索道停车场，按现场指引乘车。"
+        ],
+        [
+          "午饭",
+          "上寂照庵看看花草，吃一顿斋饭。",
+          "jizhao"
+        ],
+        [
+          "下午",
+          "前往中和索道，视运行时间安排上山。"
+        ],
+        [
+          "上山后",
+          "逛中和寺，沿途找一处能望见古城和洱海的地方。",
+          "zhonghe"
+        ],
+        [
+          "傍晚",
+          "下山回古城吃晚饭。"
+        ]
+      ]
+    },
+    {
+      "day": 3,
+      "date": "",
+      "weekday": "",
+      "title": "沙溪古镇一日往返",
+      "base": "大理古城",
+      "lat": 26.31966,
+      "lng": 99.85151,
+      "sunrise": "按日期查询",
+      "sunset": "按日期查询",
+      "transport": "大理古城 ⇄ 沙溪 · 大巴",
+      "alerts": [
+        "上车点和班次以订单为准"
+      ],
+      "timeline": [
+        [
+          "出发前",
+          "核对车票上的往返班次和站点。"
+        ],
+        [
+          "白天",
+          "从寺登街走到四方街，留时间到黑潓江边散步。",
+          "shaxi"
+        ],
+        [
+          "午饭",
+          "三娘食坊、不晚小吃、大众饮食，沿途挑一家。"
+        ],
+        [
+          "返程",
+          "按车票时间回大理，留足步行到停车场的时间。"
+        ]
+      ]
+    },
+    {
+      "day": 4,
+      "date": "",
+      "weekday": "",
+      "title": "洱海西岸慢游",
+      "base": "洱海西岸",
+      "lat": 25.74,
+      "lng": 100.17,
+      "sunrise": "按日期查询",
+      "sunset": "按日期查询",
+      "transport": "大理古城 → 洱海西岸",
+      "alerts": [],
+      "timeline": [
+        [
+          "午后",
+          "前往洱海西岸，沿湖慢慢逛。",
+          "erhai"
+        ],
+        [
+          "傍晚",
+          "顺路选好看日出的开阔位置。"
+        ]
+      ]
+    },
+    {
+      "day": 5,
+      "date": "",
+      "weekday": "",
+      "title": "洱海日出，昆明买花",
+      "base": "昆明市区",
+      "lat": 24.90548,
+      "lng": 102.78644,
+      "sunrise": "按日期查询",
+      "sunset": "按日期查询",
+      "transport": "大理站 → 昆明南站 · 动车",
+      "alerts": [
+        "提前核对车次，并确认花市营业与寄存安排"
+      ],
+      "timeline": [
+        [
+          "清晨",
+          "沿洱海西岸看日出，留时间慢慢休息。",
+          "erhai"
+        ],
+        [
+          "中午",
+          "吃午饭，湖边散步。"
+        ],
+        [
+          "下午",
+          "前往大理站，乘动车至昆明。"
+        ],
+        [
+          "晚上",
+          "逛斗南花市，看看鲜花分级与交易，挑一束喜欢的花。",
+          "dounan"
+        ]
+      ]
+    },
+    {
+      "day": 6,
+      "date": "",
+      "weekday": "",
+      "title": "海洪湿地看落日",
+      "base": "昆明市区",
+      "lat": 24.9578,
+      "lng": 102.683,
+      "sunrise": "按日期查询",
+      "sunset": "按日期查询",
+      "transport": "昆明市区 → 海洪湿地",
+      "alerts": [
+        "确认湿地最后入园时间，为返程预留余量"
+      ],
+      "timeline": [
+        [
+          "白天",
+          "在昆明市区休闲。"
+        ],
+        [
+          "傍晚前",
+          "去海洪湿地看海鸥，沿滇池岸边散步。",
+          "haihong"
+        ],
+        [
+          "返程",
+          "依据日落、景区开放及后续交通时间灵活安排。"
+        ]
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "area": "大理古城",
+      "type": "路线推荐",
+      "title": "北门菜市场",
+      "text": "第一顿晚饭从北门附近开始。想吃热的，找杨记烤饵块或喜洲粑粑。还可以留意红英小吃、九嬢稀豆粉和玉米大叔。",
+      "budget": "晚饭 · 小吃"
+    },
+    {
+      "area": "苍山",
+      "type": "路线推荐",
+      "title": "寂照庵斋饭",
+      "text": "把斋饭安排在午间。先到感通索道停车场，上山逛院子、吃午饭，下山再打车去中和索道。",
+      "budget": "午饭 · 素菜"
+    },
+    {
+      "area": "沙溪古镇",
+      "type": "路线推荐",
+      "title": "老街上挑一家小店",
+      "text": "三娘食坊、不晚小吃、大众饮食都在备选里。看看哪家顺路、排队短，吃完再去河边走走。",
+      "budget": "午饭 · 任选一家"
+    }
+  ],
+  "prep": [
+    {
+      "title": "出发前",
+      "items": [
+        "检查交通方式、景区营业时间与天气。",
+        "准备随身证件、充电宝和保暖衣物。"
+      ]
+    },
+    {
+      "title": "苍山与沙溪",
+      "items": [
+        "确认供斋及索道上行、下行末班。",
+        "核对往返车票与上车点。"
+      ]
+    },
+    {
+      "title": "洱海与昆明",
+      "items": [
+        "按需确认日出日落时间、景区入园时间。",
+        "查询花市开放时间，安排行李寄存与返程。"
+      ]
+    }
+  ],
+  "hotels": [],
+  "staySections": [],
+  "stops": [
+    {
+      "id": "dali_airport",
+      "name": "大理凤仪机场 T2",
+      "area": "dali",
+      "type": "transport",
+      "lat": 25.65111,
+      "lng": 100.31833,
+      "time": "机场公共交通",
+      "source": "https://zh.wikipedia.org/wiki/大理凤仪机场"
+    },
+    {
+      "id": "gantong",
+      "name": "苍山感通索道停车场",
+      "area": "dali",
+      "type": "transport",
+      "lat": 25.647806,
+      "lng": 100.168585,
+      "time": "寂照庵交通参考",
+      "source": "https://www.amap.com/place/B0FFG258KJ"
+    },
+    {
+      "id": "cable",
+      "name": "中和索道下站",
+      "area": "dali",
+      "type": "transport",
+      "lat": 25.697047,
+      "lng": 100.141619,
+      "time": "中和索道上行",
+      "source": "https://www.openstreetmap.org/way/43541764"
+    },
+    {
+      "id": "gate",
+      "name": "苍山门（三月街公交站）",
+      "area": "dali",
+      "type": "transport",
+      "lat": 25.697566,
+      "lng": 100.154378,
+      "time": "沙溪公共交通参考",
+      "source": "https://www.amap.com/place/BV10438965"
+    },
+    {
+      "id": "parking",
+      "name": "云海山影停车场附近",
+      "query": "剑川沙溪云海山影停车场",
+      "type": "transport",
+      "area": "shaxi",
+      "lat": 26.32395,
+      "lng": 99.85013,
+      "time": "沙溪公共交通参考",
+      "source": "https://hotels.ctrip.com/hotels/113615799.html"
+    },
+    {
+      "id": "dali_station",
+      "name": "大理站",
+      "area": "dali",
+      "type": "transport",
+      "lat": 25.5925944,
+      "lng": 100.2503917,
+      "time": "前往昆明方向",
+      "source": "https://zh.wikipedia.org/wiki/大理站"
+    },
+    {
+      "id": "kunming_south",
+      "name": "昆明南站",
+      "area": "kunming",
+      "type": "transport",
+      "lat": 24.8731194,
+      "lng": 102.8602361,
+      "time": "前往花市方向",
+      "source": "https://zh.wikipedia.org/wiki/昆明南站"
+    },
+    {
+      "id": "kunming_airport",
+      "name": "昆明长水国际机场 T1",
+      "area": "kunming",
+      "type": "transport",
+      "lat": 25.09917,
+      "lng": 102.92667,
+      "time": "机场公共交通",
+      "source": "https://zh.wikipedia.org/wiki/昆明长水国际机场"
+    }
+  ],
+  "route": [
+    "dali_airport",
+    "pagodas",
+    "market",
+    "oldtown",
+    "gantong",
+    "jizhao",
+    "gantong",
+    "cable",
+    "zhonghe",
+    "cable",
+    "gate",
+    "parking",
+    "shaxi",
+    "parking",
+    "gate",
+    "erhai",
+    "dali_station",
+    "kunming_south",
+    "dounan",
+    "haihong",
+    "kunming_airport"
+  ],
+  "routeSegments": [
+    {
+      "mode": "drive",
+      "ids": [
+        "dali_airport",
+        "pagodas",
+        "market"
+      ]
+    },
+    {
+      "mode": "walk",
+      "ids": [
+        "market",
+        "oldtown"
+      ]
+    },
+    {
+      "mode": "drive",
+      "ids": [
+        "oldtown",
+        "gantong"
+      ]
+    },
+    {
+      "mode": "walk",
+      "ids": [
+        "gantong",
+        "jizhao"
+      ]
+    },
+    {
+      "mode": "drive",
+      "ids": [
+        "gantong",
+        "cable"
+      ]
+    },
+    {
+      "mode": "cable",
+      "ids": [
+        "cable",
+        "zhonghe"
+      ]
+    },
+    {
+      "mode": "drive",
+      "ids": [
+        "cable",
+        "gate"
+      ]
+    },
+    {
+      "mode": "bus",
+      "ids": [
+        "gate",
+        "parking"
+      ]
+    },
+    {
+      "mode": "walk",
+      "ids": [
+        "parking",
+        "shaxi"
+      ]
+    },
+    {
+      "mode": "drive",
+      "ids": [
+        "oldtown",
+        "erhai",
+        "dali_station"
+      ]
+    },
+    {
+      "mode": "rail",
+      "ids": [
+        "dali_station",
+        "kunming_south"
+      ]
+    },
+    {
+      "mode": "drive",
+      "ids": [
+        "kunming_south",
+        "dounan",
+        "haihong",
+        "kunming_airport"
+      ]
+    }
+  ],
+  "spotInsights": {
+    "pagodas": {
+      "unique": "高大的千寻塔在前，两座小塔分列后方。站到侧面，三座塔的前后距离就显出来了。",
+      "history": "三塔是南诏至大理国时期留下的砖塔。千寻塔有十六层密檐，南北两座小塔则是楼阁式。"
+    },
+    "shaxi": {
+      "unique": "四方街一侧是古戏台，对面是兴教寺。顺着石板路往东走，街巷渐渐让位给河边的田野。",
+      "history": "沙溪曾是茶马古道上的集市，寺登街留下的戏台、铺面和马店，都是商旅往来的痕迹。"
+    },
+    "erhai": {
+      "unique": "沿西岸往东看，远山在晨光里先露出轮廓，随后湖面才慢慢亮起来。",
+      "history": "洱海是大理的高原淡水湖，南北长、东西窄。马久邑在西岸，村落与湖水之间是一段生态廊道。"
+    },
+    "dounan": {
+      "unique": "同一种花在不同摊位能看到好几种颜色。留心整束的包装与分级，挑一束适合带走的花。",
+      "history": "斗南从村庄里的鲜花买卖发展成大型鲜切花交易市场。晚间到访，除了买花，还能看看花商如何打包和出货。"
+    }
+  },
+  "spots": [
+    {
+      "id": "pagodas",
+      "name": "崇圣寺三塔",
+      "type": "spot",
+      "area": "dali",
+      "day": 1,
+      "time": "第 1 天 · 午后",
+      "lat": 25.7084889,
+      "lng": 100.1459389,
+      "stay": "2–3 小时",
+      "features": [
+        "千寻塔",
+        "苍山",
+        "倒影"
+      ],
+      "intro": "三塔在大理古城西北，背后是苍山。午睡后再出发，先坐景区车上山，把三塔和倒影留在下山路上。",
+      "play": "走到聚影池旁，找个能把塔尖和水面一起收入画面的位置。",
+      "note": "午后出门先看当天的入园和景区车时间，不必赶着走完全程。",
+      "ratings": {
+        "nature": 7,
+        "culture": 10,
+        "weather": 4,
+        "stamina": 4
+      },
+      "image": "assets/dali-pagodas.jpg",
+      "images": [
+        {
+          "src": "assets/dali-pagodas.jpg",
+          "caption": "苍山下的崇圣寺三塔",
+          "photoCredit": "Jackiejackie123123 · CC BY-SA 4.0",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Three_Pagodas_of_the_Chongsheng_Temple.jpg"
+        },
+        {
+          "src": "assets/dali-pagodas-pond.jpg",
+          "caption": "从聚影池望向三塔",
+          "photoCredit": "Ngguls · CC BY-SA 4.0",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:20260223_Dali_Chongsheng_Temple,_viewing_the_Three_Pagodas_and_their_reflections_from_the_Juying_Pool_02.jpg"
+        }
+      ],
+      "imageSourceType": "wikipedia",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Three_Pagodas_of_the_Chongsheng_Temple.jpg",
+      "photoCredit": "Jackiejackie123123 · CC BY-SA 4.0",
+      "infoSource": "https://zh.wikipedia.org/wiki/崇圣寺三塔",
+      "query": "崇圣寺三塔文化旅游区"
+    },
+    {
+      "id": "market",
+      "name": "北门菜市场",
+      "type": "spot",
+      "area": "dali",
+      "day": 1,
+      "time": "第 1 天 · 晚饭",
+      "lat": 25.70115,
+      "lng": 100.155831,
+      "stay": "30–60 分钟",
+      "features": [
+        "大理小吃",
+        "晚饭"
+      ],
+      "intro": "从三塔回古城，在北门一带解决晚饭。把想尝的小吃分着吃，还能给饭后逛古城留点胃口。",
+      "play": "看看有没有喜洲粑粑、红英小吃、九嬢稀豆粉、杨记烤饵块和玉米大叔。",
+      "note": "晚到时摊位可能已经收摊，就在北门附近找家还开着的店。",
+      "ratings": {
+        "nature": 2,
+        "culture": 8,
+        "weather": 2,
+        "stamina": 2
+      },
+      "images": [
+        {
+          "src": "assets/dali-beimen.jpg",
+          "caption": "北门菜市场街景",
+          "photoCredit": "Serenity_678_Johnson · Trip.com",
+          "photoSource": "https://hk.trip.com/moments/detail/dali-1445616-123726667/"
+        }
+      ],
+      "imageSourceType": "web",
+      "infoSource": "https://www.amap.com/place/B0FFI12RQH",
+      "query": "大理古城北门大菜市场",
+      "image": "assets/dali-beimen.jpg",
+      "photoCredit": "Serenity_678_Johnson · Trip.com",
+      "photoSource": "https://hk.trip.com/moments/detail/dali-1445616-123726667/"
+    },
+    {
+      "id": "oldtown",
+      "name": "大理古城",
+      "type": "spot",
+      "area": "dali",
+      "day": 1,
+      "time": "第 1 天 · 晚上",
+      "lat": 25.693889,
+      "lng": 100.161128,
+      "stay": "1–2 小时",
+      "features": [
+        "古城夜色",
+        "散步"
+      ],
+      "intro": "晚饭后从北门往城里走，沿街看看白墙青瓦和渐次亮起的灯。",
+      "play": "以五华楼为散步的参考点，走累了就往三月街方向回。",
+      "note": "地图标在五华楼。去沙溪的大巴要在古城西边的苍山门附近乘坐。",
+      "ratings": {
+        "nature": 4,
+        "culture": 9,
+        "weather": 2,
+        "stamina": 3
+      },
+      "images": [
+        {
+          "src": "assets/dali-old-town.jpg",
+          "caption": "暮色中的大理古城",
+          "photoCredit": "Ngguls · CC BY-SA 4.0",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:20260223_Dali_Old_Town_27.jpg"
+        }
+      ],
+      "imageSourceType": "wikipedia",
+      "infoSource": "https://zh.wikipedia.org/wiki/大理镇",
+      "query": "大理古城五华楼",
+      "locationSource": "https://www.amap.com/place/B036800DK2",
+      "image": "assets/dali-old-town.jpg",
+      "photoCredit": "Ngguls · CC BY-SA 4.0",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:20260223_Dali_Old_Town_27.jpg"
+    },
+    {
+      "id": "jizhao",
+      "name": "寂照庵",
+      "type": "spot",
+      "area": "dali",
+      "day": 2,
+      "time": "第 2 天 · 午间",
+      "lat": 25.646321,
+      "lng": 100.163717,
+      "stay": "1–2 小时",
+      "features": [
+        "苍山",
+        "花木庭院",
+        "斋饭"
+      ],
+      "intro": "藏在苍山林间的小庵，院子里种着许多多肉和花草。赶在午饭前到，逛一圈再吃斋饭。",
+      "play": "打车到苍山感通索道停车场，再按现场指引换乘或步行。往返车记录价为每人 30 元。",
+      "note": "先问清当天供斋时间。午后要转去中和索道，两个索道的入口不同。",
+      "ratings": {
+        "nature": 8,
+        "culture": 7,
+        "weather": 4,
+        "stamina": 5
+      },
+      "image": "assets/dali-jizhao.jpg",
+      "images": [
+        {
+          "src": "assets/dali-jizhao.jpg",
+          "caption": "寂照庵大雄宝殿",
+          "photoCredit": "Kcx36 · CC BY-SA 4.0",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:寂照庵大雄宝殿.jpg"
+        }
+      ],
+      "imageSourceType": "wikipedia",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:寂照庵大雄宝殿.jpg",
+      "photoCredit": "Kcx36 · CC BY-SA 4.0",
+      "infoSource": "https://www.visityunnanchina.com/attractions/cultural-attractions/dalis-jizhao-temple",
+      "query": "大理寂照庵",
+      "locationSource": "https://www.amap.com/place/B0FFFSA0F3"
+    },
+    {
+      "id": "zhonghe",
+      "name": "中和寺",
+      "type": "spot",
+      "area": "dali",
+      "day": 2,
+      "time": "第 2 天 · 下午",
+      "lat": 25.68681,
+      "lng": 100.13041,
+      "stay": "1–2 小时",
+      "features": [
+        "中和索道",
+        "山林",
+        "远眺洱海"
+      ],
+      "intro": "中和寺在苍山半山，坐中和索道穿过松林，上山后就近逛寺院，换个角度看古城和洱海。",
+      "play": "从感通片区下山，重新打车到中和索道下站。沿山道走一小段，再乘索道返回。",
+      "note": "乘索道前确认返程末班和当天运行情况，留出下山时间。",
+      "ratings": {
+        "nature": 9,
+        "culture": 7,
+        "weather": 7,
+        "stamina": 4
+      },
+      "image": "assets/dali-zhonghe.jpg",
+      "images": [
+        {
+          "src": "assets/dali-zhonghe.jpg",
+          "caption": "苍山中和寺",
+          "photoCredit": "Pavel Špindler · CC BY 3.0",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Dali_-_chr%C3%A1m_Zhonghe_Si_-_panoramio_%282%29.jpg"
+        }
+      ],
+      "imageSourceType": "wikipedia",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Dali_-_chr%C3%A1m_Zhonghe_Si_-_panoramio_%282%29.jpg",
+      "photoCredit": "Pavel Špindler · CC BY 3.0",
+      "infoSource": "https://www.dalitravel.cn/content/read/234.html",
+      "query": "大理苍山中和寺",
+      "locationSource": "https://mapcarta.com/W285046195"
+    },
+    {
+      "id": "shaxi",
+      "name": "沙溪古镇",
+      "type": "spot",
+      "area": "shaxi",
+      "day": 3,
+      "time": "第 3 天",
+      "lat": 26.31966,
+      "lng": 99.85151,
+      "stay": "留出一天",
+      "features": [
+        "茶马古道",
+        "寺登街",
+        "玉津桥"
+      ],
+      "intro": "坐大巴到剑川沙溪，在古戏台旁的树下歇一会儿，再沿着石板巷走到玉津桥。",
+      "play": "先逛四方街和古戏台，吃完午饭再去黑潓江边走走。三娘食坊、不晚小吃、大众饮食任选一家。",
+      "note": "图钉在古镇中心。大巴站名为“沙溪古镇（云海山影停车场）”，返程看准车票上的上车点。",
+      "ratings": {
+        "nature": 7,
+        "culture": 10,
+        "weather": 4,
+        "stamina": 4
+      },
+      "image": "assets/shaxi-stage.jpg",
+      "images": [
+        {
+          "src": "assets/shaxi-stage.jpg",
+          "caption": "沙溪四方街与古戏台",
+          "photoCredit": "Jingzhe_hkc · CC BY-SA 3.0",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:兴教寺（戏台及广场）.JPG"
+        },
+        {
+          "src": "assets/shaxi-lane.jpg",
+          "caption": "沙溪石板巷",
+          "photoCredit": "Matthieu Lelievre · CC BY-SA 2.0",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:剑川沙溪古镇_08.jpg"
+        }
+      ],
+      "imageSourceType": "wikipedia",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:兴教寺（戏台及广场）.JPG",
+      "photoCredit": "Jingzhe_hkc · CC BY-SA 3.0",
+      "infoSource": "https://www.ynxc.gov.cn/html/2026/whxdfocus_0909/3037273.html",
+      "query": "剑川沙溪古镇四方街",
+      "locationSource": "https://commons.wikimedia.org/wiki/Category:Xingjiao_Temple_(Jianchuan)"
+    },
+    {
+      "id": "erhai",
+      "name": "洱海 · 马久邑",
+      "type": "spot",
+      "area": "dali",
+      "day": 4,
+      "time": "第 4–5 天",
+      "lat": 25.74,
+      "lng": 100.17,
+      "stay": "一晚一早",
+      "features": [
+        "洱海西岸",
+        "湖边散步",
+        "日出"
+      ],
+      "intro": "马久邑村在洱海西岸，沿湖散步，清晨看山脊上的第一道光。",
+      "play": "沿公共生态廊道寻找开阔的观景点，实际日出时刻以日期和天气为准。",
+      "note": "地图为村庄附近的参考点。日出配图摄于洱海龙龛一带，无需特意绕行。",
+      "ratings": {
+        "nature": 10,
+        "culture": 5,
+        "weather": 9,
+        "stamina": 2
+      },
+      "image": "assets/erhai-sunrise.jpg",
+      "images": [
+        {
+          "src": "assets/erhai-sunrise.jpg",
+          "caption": "洱海日出 · 龙龛一带",
+          "photoCredit": "Trip.com · 洱海日出游记",
+          "photoSource": "https://sg.trip.com/moments/theme/poi-longkan-pier-viewing-platform-69415787-sunrise-watching-990211/"
+        },
+        {
+          "src": "assets/erhai-lakeside.jpg",
+          "caption": "洱海生态廊道沿岸",
+          "photoCredit": "携程攻略 · 洱海生态廊道",
+          "photoSource": "https://you.ctrip.com/sight/dalicity1445616/125707742.html"
+        }
+      ],
+      "imageSourceType": "web",
+      "photoSource": "https://sg.trip.com/moments/theme/poi-longkan-pier-viewing-platform-69415787-sunrise-watching-990211/",
+      "photoCredit": "Trip.com · 洱海日出游记",
+      "infoSource": "https://zh.wikipedia.org/wiki/洱海",
+      "query": "大理马久邑村"
+    },
+    {
+      "id": "dounan",
+      "name": "斗南花市",
+      "type": "spot",
+      "area": "kunming",
+      "day": 5,
+      "time": "第 5 天 · 晚上",
+      "lat": 24.90548,
+      "lng": 102.78644,
+      "stay": "1–2 小时",
+      "features": [
+        "鲜切花",
+        "夜市",
+        "买花"
+      ],
+      "intro": "从昆明南站可前往斗南花市，看晚间的鲜花交易；成束的玫瑰和各色花材摆满摊位。",
+      "play": "先沿过道看一圈，问清是一枝还是一束的价格，再决定带哪一束走。",
+      "note": "前往前先查交易时间；若需要带走鲜花，可询问包装和寄送方式。",
+      "ratings": {
+        "nature": 4,
+        "culture": 9,
+        "weather": 1,
+        "stamina": 3
+      },
+      "image": "assets/dounan-flowers.jpg",
+      "images": [
+        {
+          "src": "assets/dounan-flowers.jpg",
+          "caption": "斗南花市的成束鲜花",
+          "photoCredit": "drnan tu · CC BY-SA 2.0",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:昆明斗南花卉市场_(8512714102).jpg"
+        },
+        {
+          "src": "assets/dounan-hall.jpg",
+          "caption": "斗南花卉市场交易大厅",
+          "photoCredit": "瑞丽江的河水 · CC BY-SA 4.0",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:昆明斗南花卉市场02.jpg"
+        }
+      ],
+      "imageSourceType": "wikipedia",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:昆明斗南花卉市场_(8512714102).jpg",
+      "photoCredit": "drnan tu · CC BY-SA 2.0",
+      "infoSource": "https://www.ynxc.gov.cn/html/2025/focus_0403/3022248.html",
+      "query": "斗南花卉市场",
+      "locationSource": "https://mapcarta.com/W1167253062"
+    },
+    {
+      "id": "haihong",
+      "name": "海洪湿地",
+      "type": "spot",
+      "area": "kunming",
+      "day": 6,
+      "time": "第 6 天 · 傍晚",
+      "lat": 24.9578,
+      "lng": 102.683,
+      "stay": "1–2 小时",
+      "features": [
+        "滇池",
+        "红嘴鸥",
+        "落日"
+      ],
+      "intro": "行程的最后一站在滇池边。冬天的红嘴鸥飞过水面，岸边有一片水杉林，日落前可以边走边看。",
+      "play": "沿湿地步道走一段，再到视野开阔的岸边看海鸥；日落时间按当日日期查询。",
+      "note": "提前确认最后入园及闭园时间，为返程留出充足余量。",
+      "ratings": {
+        "nature": 10,
+        "culture": 3,
+        "weather": 9,
+        "stamina": 3
+      },
+      "image": "assets/haihong-sunset.webp",
+      "images": [
+        {
+          "src": "assets/haihong-sunset.webp",
+          "caption": "海洪湿地落日与海鸥",
+          "photoCredit": "Trip.com · 海洪湿地图库",
+          "photoSource": "https://my.trip.com/travel-guide/attraction/kunming/haihong-wetland-112647020/"
+        },
+        {
+          "src": "assets/haihong-dianchi-gull.jpg",
+          "caption": "滇池畔的红嘴鸥",
+          "photoCredit": "张元柏 · CC BY-SA 3.0",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:2011_云南_昆明_滇池-海鸥_-_panoramio.jpg"
+        }
+      ],
+      "imageSourceType": "web",
+      "photoSource": "https://my.trip.com/travel-guide/attraction/kunming/haihong-wetland-112647020/",
+      "photoCredit": "Trip.com · 海洪湿地图库",
+      "infoSource": "https://www.ynxc.gov.cn/html/2024/dongtailunbo_1022/3028401.html",
+      "query": "海洪湿地公园",
+      "locationSource": "https://mapcarta.com/W1060951333"
+    }
+  ]
+}

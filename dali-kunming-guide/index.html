@@ -1,0 +1,3642 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>大理昆明 6 日游｜Amber的漂流日记</title>
+  <meta name="description" content="大理古城、苍山、沙溪、洱海和昆明的六日游路线参考。">
+  <style>
+    :root {
+      --bg: #f5f2ec;
+      --paper: #fffaf2;
+      --ink: #18211d;
+      --muted: #687069;
+      --line: #ded4c5;
+      --green: #275745;
+      --blue: #1e6a8c;
+      --orange: #bc6339;
+      --gold: #c29334;
+      --shadow: 0 14px 36px rgba(42, 34, 20, .12);
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.58;
+    }
+
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button, select { font: inherit; }
+    button { cursor: pointer; }
+
+    .hero {
+      position: relative;
+      min-height: 68vh;
+      display: grid;
+      align-items: end;
+      padding: 32px;
+      color: #fff;
+      overflow: hidden;
+      background: #0c1511;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(180deg, rgba(12, 21, 17, .12), rgba(12, 21, 17, .76));
+      pointer-events: none;
+    }
+
+    #heroMediaSlot {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .hero-media.is-video {
+      background: #0c1511;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      width: min(1120px, 100%);
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: rgba(255,255,255,.82);
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 920px;
+      margin: 0;
+      font-size: clamp(38px, 7vw, 88px);
+      line-height: .98;
+      letter-spacing: 0;
+    }
+
+    .hero-copy {
+      max-width: 820px;
+      margin: 18px 0 0;
+      color: rgba(255,255,255,.88);
+      font-size: clamp(17px, 2vw, 23px);
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+    }
+
+    .hero-stat {
+      min-width: 145px;
+      padding: 12px 14px;
+      border: 1px solid rgba(255,255,255,.28);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.12);
+      backdrop-filter: blur(12px);
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-size: 22px;
+    }
+
+    .hero-stat span {
+      color: rgba(255,255,255,.8);
+      font-size: 13px;
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 500;
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 14px;
+      overflow-x: auto;
+      border-bottom: 1px solid var(--line);
+      background: rgba(255,250,242,.9);
+      backdrop-filter: blur(16px);
+    }
+
+    .nav a {
+      flex: 0 0 auto;
+      padding: 8px 12px;
+      border-radius: 999px;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .nav a:hover {
+      background: #eadfce;
+      text-decoration: none;
+    }
+
+    .nav a::before {
+      content: attr(data-icon);
+      display: none;
+    }
+
+    section { padding: 54px 24px; }
+
+    .inner {
+      width: min(1180px, 100%);
+      margin: 0 auto;
+    }
+
+    .kicker {
+      margin: 0 0 8px;
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: clamp(28px, 4vw, 48px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      max-width: 820px;
+      margin: 0 0 26px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .notice {
+      margin: 18px 0 0;
+      padding: 14px 16px;
+      border: 1px solid #e0bf82;
+      border-radius: var(--radius);
+      background: #fff4d8;
+      color: #6a4b14;
+      font-weight: 700;
+    }
+
+    .map-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 380px;
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .map-wrap {
+      position: relative;
+      min-height: 640px;
+    }
+
+    #map {
+      height: 100%;
+      min-height: 640px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    #map.map-fallback {
+      display: grid;
+      place-items: center;
+      padding: 22px;
+      background: #e9dfd0;
+      color: var(--muted);
+      text-align: center;
+      font-weight: 800;
+    }
+
+    .route-status {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      z-index: 460;
+      display: none;
+      align-items: center;
+      gap: 10px;
+      width: fit-content;
+      max-width: calc(100% - 28px);
+      padding: 10px 12px;
+      border: 1px solid rgba(222, 212, 197, .9);
+      border-radius: var(--radius);
+      background: rgba(255, 250, 242, .94);
+      color: var(--muted);
+      box-shadow: 0 10px 28px rgba(41, 54, 48, .16);
+      backdrop-filter: blur(14px);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .route-status.show {
+      display: flex;
+    }
+
+    .route-status.warning {
+      border-color: #e0bf82;
+      background: rgba(255, 244, 216, .96);
+      color: #6a4b14;
+    }
+
+    .route-status::before {
+      content: "";
+      flex: 0 0 auto;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--blue);
+    }
+
+    .route-status.warning::before {
+      background: var(--orange);
+    }
+
+    .spot-panel, .card, .food-card, .prep-card, .transport-card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper);
+      box-shadow: var(--shadow);
+    }
+
+    .spot-panel {
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      position: relative;
+    }
+
+    .sheet-close {
+      display: none;
+    }
+
+    .panel-img-wrap {
+      position: relative;
+      height: 210px;
+      min-height: 0;
+      background: #d8d2c8;
+      overflow: hidden;
+    }
+
+    .panel-img {
+      position: absolute;
+      inset: 0;
+      height: 100%;
+      min-height: 0;
+      background: #d8d2c8 center / cover;
+    }
+
+    .panel-video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      background: #111;
+    }
+
+    .panel-img,
+    .rating-image {
+      cursor: zoom-in;
+    }
+
+    .panel-img.has-video {
+      cursor: default;
+    }
+
+    .panel-img:focus-visible,
+    .rating-image:focus-visible {
+      outline: 3px solid rgba(30, 106, 140, .55);
+      outline-offset: -3px;
+    }
+
+    .carousel-button {
+      position: absolute;
+      top: 50%;
+      z-index: 4;
+      display: none;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border: 1px solid rgba(255, 255, 255, .48);
+      border-radius: 50%;
+      background: rgba(255, 250, 242, .9);
+      color: var(--ink);
+      box-shadow: 0 8px 20px rgba(41, 54, 48, .18);
+      transform: translateY(-50%);
+      font-size: 24px;
+      line-height: 1;
+    }
+
+    .carousel-button.prev {
+      left: 10px;
+    }
+
+    .carousel-button.next {
+      right: 10px;
+    }
+
+    .panel-img-wrap.has-multiple .carousel-button {
+      display: grid;
+    }
+
+    .carousel-dots {
+      position: absolute;
+      left: 50%;
+      bottom: 10px;
+      z-index: 4;
+      display: none;
+      gap: 6px;
+      transform: translateX(-50%);
+    }
+
+    .panel-img-wrap.has-multiple .carousel-dots {
+      display: flex;
+    }
+
+    .carousel-dot {
+      width: 7px;
+      height: 7px;
+      border: 0;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .62);
+      box-shadow: 0 1px 5px rgba(0, 0, 0, .3);
+      padding: 0;
+    }
+
+    .carousel-dot.active {
+      background: #fff;
+      transform: scale(1.18);
+    }
+
+    .panel-body {
+      padding: 16px;
+      overflow: auto;
+    }
+
+    .panel-body h3 {
+      margin: 0 0 7px;
+      font-size: 23px;
+      line-height: 1.14;
+    }
+
+    .panel-intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 10px 0;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 26px;
+      padding: 3px 8px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .tag.main {
+      border-color: transparent;
+      background: var(--green);
+      color: #fff;
+    }
+
+    .detail-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin: 12px 0 0;
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 10px 0 0;
+    }
+
+    .action-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 30px;
+      padding: 5px 9px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .action-link.primary {
+      border-color: transparent;
+      background: var(--green);
+      color: #fff;
+    }
+
+    .action-link:hover {
+      text-decoration: none;
+      filter: brightness(.98);
+    }
+
+    .mini-card {
+      min-width: 0;
+      padding: 11px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fffdf8;
+    }
+
+    .mini-card.context {
+      background: #f4f8f3;
+    }
+
+    .mini-card h4 {
+      margin: 0 0 5px;
+      font-size: 14px;
+      line-height: 1.2;
+    }
+
+    .mini-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.48;
+    }
+
+    .route-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .day-list-wrap {
+      display: grid;
+      grid-template-columns: 74px minmax(0, 1fr);
+      gap: 14px;
+      align-items: start;
+    }
+
+    .day-jump {
+      position: sticky;
+      top: 82px;
+      display: grid;
+      gap: 8px;
+      margin-top: 18px;
+      padding: 8px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 250, 242, .92);
+      box-shadow: 0 10px 26px rgba(42, 34, 20, .08);
+      backdrop-filter: blur(12px);
+    }
+
+    .day-jump button {
+      display: grid;
+      place-items: center;
+      min-height: 42px;
+      padding: 5px 4px;
+      border: 1px solid transparent;
+      border-radius: var(--radius);
+      background: transparent;
+      color: var(--muted);
+      line-height: 1.1;
+    }
+
+    .day-jump button:hover,
+    .day-jump button.active {
+      border-color: transparent;
+      background: var(--green);
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .day-jump strong {
+      display: block;
+      font-size: 15px;
+      font-weight: 900;
+    }
+
+    .day-jump span {
+      display: block;
+      margin-top: 2px;
+      font-size: 10px;
+      font-weight: 800;
+      opacity: .78;
+    }
+
+    .card {
+      padding: 18px;
+      box-shadow: none;
+    }
+
+    .day-card {
+      scroll-margin-top: 84px;
+    }
+
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+
+    .card-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.2;
+    }
+
+    .card p {
+      margin: 4px 0 0;
+      color: var(--muted);
+    }
+
+    .date-pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 26px;
+      padding: 3px 9px;
+      border: 1px solid #d8e2d9;
+      border-radius: 999px;
+      background: #f2f7f0;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    .day-toggle {
+      display: none;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 8px;
+      margin: 12px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .timeline li {
+      display: grid;
+      grid-template-columns: 104px minmax(0, 1fr);
+      gap: 10px;
+      padding: 10px;
+      border-radius: var(--radius);
+      background: #f8efe2;
+    }
+
+    .timeline strong {
+      color: var(--green);
+    }
+
+    .timeline button {
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      text-align: left;
+      font-weight: 800;
+      text-decoration: underline;
+      text-decoration-color: rgba(30, 106, 140, .35);
+      text-underline-offset: 3px;
+    }
+
+    .day-meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .day-meta div {
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fffdf8;
+    }
+
+    .day-meta strong {
+      display: block;
+      color: var(--ink);
+    }
+
+    .alert-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 12px 0 0;
+    }
+
+    .alert-chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      padding: 4px 9px;
+      border: 1px solid #e0bf82;
+      border-radius: 999px;
+      background: #fff4d8;
+      color: #6a4b14;
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .side-stack {
+      position: sticky;
+      top: 68px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .transport-card, .rating-card {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper);
+    }
+
+    .rating-card {
+      max-height: calc(100vh - 96px);
+      overflow: auto;
+    }
+
+    .transport-card h3, .rating-card h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    .rating-image {
+      width: 100%;
+      aspect-ratio: 16 / 8.6;
+      margin: 0 0 10px;
+      border-radius: var(--radius);
+      background: #d8d2c8 center / cover;
+    }
+
+    .rating-image.has-video {
+      position: relative;
+    }
+
+    .rating-image.has-video::after {
+      content: "播放视频";
+      position: absolute;
+      left: 12px;
+      bottom: 10px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(255, 250, 242, .92);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .rating-card h3 {
+      line-height: 1.22;
+    }
+
+    .rating-card p {
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .rating-card .tag-row {
+      margin: 7px 0 8px;
+    }
+
+    .rating-card .tag {
+      min-height: 24px;
+      padding: 2px 7px;
+    }
+
+    label {
+      display: grid;
+      gap: 6px;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 900;
+    }
+
+    select {
+      width: 100%;
+      min-height: 42px;
+      padding: 0 10px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fff;
+      color: var(--ink);
+    }
+
+    .estimate {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .estimate div {
+      min-width: 0;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fff;
+    }
+
+    .estimate strong {
+      display: block;
+      font-size: 18px;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 58px minmax(0, 1fr) 30px;
+      gap: 8px;
+      align-items: center;
+      margin: 6px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .bar {
+      height: 8px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: #e7ddce;
+    }
+
+    .bar span {
+      display: block;
+      height: 100%;
+      background: var(--orange);
+    }
+
+    .panel-rating {
+      display: none;
+    }
+
+    .food-grid, .prep-grid, .stay-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .stay-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .stay-layout {
+      display: grid;
+      grid-template-columns: 74px minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
+      margin-top: 18px;
+    }
+
+    .stay-jump {
+      position: sticky;
+      top: 82px;
+      z-index: 20;
+      display: grid;
+      gap: 8px;
+      padding: 8px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 250, 242, .92);
+      box-shadow: 0 10px 26px rgba(42, 34, 20, .08);
+      backdrop-filter: blur(12px);
+    }
+
+    .stay-jump a {
+      display: grid;
+      place-items: center;
+      min-height: 48px;
+      padding: 5px 4px;
+      border: 1px solid transparent;
+      border-radius: var(--radius);
+      color: var(--muted);
+      line-height: 1.1;
+      text-decoration: none;
+    }
+
+    .stay-jump a:hover,
+    .stay-jump a.active {
+      border-color: transparent;
+      background: var(--green);
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .stay-jump strong {
+      display: block;
+      font-size: 15px;
+      font-weight: 900;
+    }
+
+    .stay-jump span {
+      display: block;
+      margin-top: 3px;
+      font-size: 10px;
+      font-weight: 800;
+      opacity: .8;
+    }
+
+    .stay-city {
+      margin-top: 34px;
+      padding-top: 26px;
+      border-top: 1px solid var(--line);
+      scroll-margin-top: 88px;
+    }
+
+    .stay-city:first-of-type {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    .stay-city-title {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 3vw, 34px);
+    }
+
+    .stay-card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fffdf8;
+      box-shadow: none;
+    }
+
+    .stay-card.recommended {
+      border-color: #8eb29e;
+      background: #f5faf6;
+      box-shadow: inset 4px 0 0 var(--green);
+    }
+
+    .stay-card.selected {
+      border: 2px solid var(--blue);
+      background: linear-gradient(135deg, #dceef7 0%, #f2f9fc 58%, #e8f4f9 100%);
+      box-shadow: inset 5px 0 0 var(--blue), 0 14px 30px rgba(30, 106, 140, .18);
+    }
+
+    .stay-card.selected .stay-rank {
+      color: var(--blue);
+    }
+
+    .stay-card.selected .stay-score {
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .stay-card.selected .stay-details div {
+      border-color: #c6dce7;
+      background: rgba(255, 255, 255, .82);
+    }
+
+    .stay-card.selected .stay-note:not(.warning) {
+      background: #d4e8f1;
+      color: #315d70;
+    }
+
+    .tag.confirmed {
+      border-color: transparent;
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .stay-cover {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      margin: 0;
+      overflow: hidden;
+      border: 1px solid rgba(41, 54, 48, .12);
+      border-radius: calc(var(--radius) - 1px);
+      background: #e8e1d6;
+    }
+
+    .stay-cover img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .stay-cover figcaption {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      padding: 3px 7px;
+      border-radius: 999px;
+      background: rgba(24, 33, 29, .72);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800;
+      line-height: 1.3;
+      backdrop-filter: blur(6px);
+    }
+
+    .stay-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .stay-rank {
+      margin: 0 0 5px;
+      color: var(--orange);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+    }
+
+    .stay-card h3 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.25;
+    }
+
+    .stay-score {
+      flex: 0 0 auto;
+      padding: 6px 9px;
+      border-radius: 999px;
+      background: #e8f1eb;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    .stay-price {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: baseline;
+    }
+
+    .stay-price strong {
+      color: var(--green);
+      font-size: 26px;
+    }
+
+    .stay-price span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .stay-details {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin: 0;
+    }
+
+    .stay-details div {
+      padding: 9px 10px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.7);
+    }
+
+    .stay-details dt {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 900;
+    }
+
+    .stay-details dd {
+      margin: 3px 0 0;
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1.4;
+    }
+
+    .stay-note {
+      margin: 0;
+      padding: 10px 12px;
+      border-radius: var(--radius);
+      background: #f2ece2;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .stay-note.warning {
+      background: #fff0e0;
+      color: #7a451f;
+    }
+
+    .stay-card .action-link {
+      width: fit-content;
+      margin-top: auto;
+    }
+
+    .food-card, .prep-card {
+      padding: 16px;
+      box-shadow: none;
+    }
+
+    .food-card h3, .prep-card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+
+    .food-card p, .prep-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .prep-card ul {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+    }
+
+    .marker-pin {
+      width: 30px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      border: 2px solid #fff;
+      border-radius: 50% 50% 50% 4px;
+      background: var(--blue);
+      color: #fff;
+      box-shadow: 0 7px 18px rgba(0,0,0,.25);
+      transform: rotate(-45deg);
+      font-weight: 900;
+    }
+
+    .marker-pin span {
+      transform: rotate(45deg);
+      font-size: 12px;
+    }
+
+    .marker-pin.hotel { background: var(--gold); }
+    .marker-pin.airport { background: var(--green); }
+
+    footer {
+      padding: 22px 24px 44px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+    }
+
+    .image-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 2200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: rgba(12, 21, 17, .88);
+      backdrop-filter: blur(12px);
+    }
+
+    .image-lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-image {
+      max-width: min(1120px, 100%);
+      max-height: min(82vh, 780px);
+      border-radius: var(--radius);
+      box-shadow: 0 22px 60px rgba(0, 0, 0, .38);
+      object-fit: contain;
+      background: #111;
+      touch-action: pan-y;
+    }
+
+    .lightbox-video {
+      display: none;
+      max-width: min(1120px, 100%);
+      max-height: min(82vh, 780px);
+      border-radius: var(--radius);
+      box-shadow: 0 22px 60px rgba(0, 0, 0, .38);
+      background: #111;
+      touch-action: pan-y;
+    }
+
+    .image-lightbox.show-video .lightbox-image {
+      display: none;
+    }
+
+    .image-lightbox.show-video .lightbox-video {
+      display: block;
+    }
+
+    .lightbox-nav {
+      position: absolute;
+      top: 50%;
+      z-index: 2;
+      display: none;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      border: 1px solid rgba(255, 255, 255, .34);
+      border-radius: 50%;
+      background: rgba(255, 250, 242, .92);
+      color: var(--ink);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, .24);
+      transform: translateY(-50%);
+      font-size: 30px;
+      line-height: 1;
+    }
+
+    .lightbox-nav.prev {
+      left: max(18px, env(safe-area-inset-left, 0px));
+    }
+
+    .lightbox-nav.next {
+      right: max(18px, env(safe-area-inset-right, 0px));
+    }
+
+    .image-lightbox.has-multiple .lightbox-nav {
+      display: grid;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: max(18px, env(safe-area-inset-top, 0px));
+      right: max(18px, env(safe-area-inset-right, 0px));
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border: 1px solid rgba(255, 255, 255, .28);
+      border-radius: 50%;
+      background: rgba(255, 250, 242, .94);
+      color: var(--ink);
+      font-size: 28px;
+      line-height: 1;
+    }
+
+    .lightbox-caption {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: max(18px, env(safe-area-inset-bottom, 0px));
+      color: rgba(255, 255, 255, .86);
+      text-align: center;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .lightbox-dots {
+      position: absolute;
+      left: 50%;
+      bottom: max(46px, calc(env(safe-area-inset-bottom, 0px) + 46px));
+      z-index: 2;
+      display: none;
+      gap: 7px;
+      transform: translateX(-50%);
+    }
+
+    .image-lightbox.has-multiple .lightbox-dots {
+      display: flex;
+    }
+
+    .lightbox-dot {
+      width: 8px;
+      height: 8px;
+      border: 0;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .54);
+      box-shadow: 0 1px 6px rgba(0, 0, 0, .38);
+      padding: 0;
+    }
+
+    .lightbox-dot.active {
+      background: #fff;
+      transform: scale(1.2);
+    }
+
+    @media (max-width: 980px) {
+      .map-grid, .two-col { grid-template-columns: 1fr; }
+      .side-stack { position: static; }
+      .map-wrap, #map { min-height: 520px; }
+      .food-grid, .prep-grid, .stay-grid { grid-template-columns: repeat(2, 1fr); }
+      .stay-layout {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+      .day-list-wrap {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .day-jump,
+      .stay-jump {
+        z-index: 20;
+        display: flex;
+        gap: 6px;
+        margin: 14px 0 0;
+        padding: 7px;
+        overflow-x: auto;
+      }
+
+      .day-jump button {
+        flex: 0 0 54px;
+      }
+
+      .stay-jump a {
+        flex: 1 0 92px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      body {
+        padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 26px 18px 28px;
+      }
+
+      .hero-inner {
+        margin-top: 28px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .hero-copy {
+        font-size: 17px;
+      }
+
+      .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        margin-top: 18px;
+      }
+
+      .hero-stat {
+        min-width: 0;
+        padding: 9px 10px;
+      }
+
+      .hero-stat strong {
+        font-size: 17px;
+        line-height: 1.15;
+      }
+
+      .hero-stat span {
+        font-size: 11px;
+        line-height: 1.25;
+      }
+
+      .notice {
+        font-size: 14px;
+      }
+
+      .nav {
+        position: fixed;
+        inset: auto 10px calc(10px + env(safe-area-inset-bottom, 0px)) 10px;
+        z-index: 1200;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 4px;
+        padding: 8px;
+        border: 1px solid rgba(41, 54, 48, .14);
+        border-radius: 18px;
+        background: rgba(255, 250, 242, .94);
+        box-shadow: 0 18px 44px rgba(41, 54, 48, .18);
+      }
+
+      .nav.compact {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .nav a {
+        display: grid;
+        place-items: center;
+        gap: 2px;
+        min-height: 52px;
+        padding: 4px 2px;
+        border-radius: 12px;
+        font-size: 12px;
+        line-height: 1.2;
+        text-align: center;
+        white-space: nowrap;
+      }
+
+      .nav a::before {
+        display: block;
+        font-size: 17px;
+        line-height: 1;
+      }
+
+      section {
+        padding: 44px 16px;
+      }
+
+      h2 {
+        font-size: 34px;
+      }
+
+      .lead {
+        font-size: 16px;
+      }
+
+      .map-grid {
+        display: block;
+      }
+
+      .map-wrap {
+        height: 62vh;
+        min-height: 440px;
+      }
+
+      #map {
+        height: 100%;
+        min-height: 0;
+        border-radius: 12px;
+      }
+
+      .route-status {
+        bottom: 12px;
+        font-size: 12px;
+      }
+    }
+
+    /* 单列布局没有常驻的右侧详情，直接在当前行程上方打开景点卡片。 */
+    @media (max-width: 980px) {
+      .spot-panel {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1300;
+        max-height: min(78vh, 640px);
+        border-radius: 18px 18px 0 0;
+        transform: translateY(106%);
+        transition: transform .28s ease;
+        box-shadow: 0 -18px 48px rgba(41, 54, 48, .24);
+      }
+
+      .spot-panel.open {
+        transform: translateY(0);
+      }
+
+      .spot-panel::before {
+        content: "";
+        position: absolute;
+        top: 8px;
+        left: 50%;
+        width: 44px;
+        height: 5px;
+        border-radius: 999px;
+        background: rgba(41, 54, 48, .22);
+        transform: translateX(-50%);
+        z-index: 2;
+      }
+
+      .sheet-close {
+        display: grid;
+        place-items: center;
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        z-index: 3;
+        width: 34px;
+        height: 34px;
+        border: 0;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, .92);
+        color: var(--ink);
+        font-size: 24px;
+        line-height: 1;
+        box-shadow: 0 8px 20px rgba(41, 54, 48, .16);
+      }
+
+      .panel-img {
+        min-height: 0;
+      }
+
+      .panel-img-wrap {
+        height: 170px;
+      }
+
+      .panel-body {
+        max-height: calc(78vh - 170px);
+        padding: 16px 16px calc(18px + env(safe-area-inset-bottom, 0px));
+      }
+
+      .panel-body h3 {
+        font-size: 21px;
+      }
+
+      .panel-intro {
+        font-size: 14px;
+      }
+
+      .detail-list {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .mini-card {
+        padding: 10px;
+      }
+
+      .panel-rating {
+        display: block;
+        margin-top: 12px;
+        padding: 12px;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: #fffdf8;
+      }
+
+      .panel-rating h4 {
+        margin: 0 0 6px;
+        font-size: 16px;
+      }
+
+      .panel-rating p {
+        margin: 0 0 8px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .route-list {
+        margin-top: 12px;
+      }
+
+      .day-jump {
+        top: 10px;
+        border-radius: 999px;
+      }
+
+      .day-card {
+        padding: 14px;
+        scroll-margin-top: 80px;
+      }
+
+      .card-head {
+        align-items: flex-start;
+        margin-bottom: 0;
+      }
+
+      .card h3 {
+        font-size: 19px;
+      }
+
+      .card-title-row {
+        gap: 6px;
+      }
+
+      .date-pill {
+        min-height: 24px;
+        padding: 2px 8px;
+        font-size: 11px;
+      }
+
+      .day-card:not(.expanded) .timeline,
+      .day-card:not(.expanded) .day-meta,
+      .day-card:not(.expanded) .alert-strip {
+        display: none;
+      }
+
+      .day-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: auto;
+        padding: 7px 10px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: #fffdf8;
+        color: var(--green);
+        font-size: 13px;
+        font-weight: 900;
+        white-space: nowrap;
+      }
+
+      .side-stack {
+        gap: 10px;
+      }
+
+      .transport-card,
+      .rating-card {
+        padding: 14px;
+      }
+
+      .estimate {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .estimate div {
+        padding: 9px;
+      }
+
+      .estimate strong {
+        font-size: 16px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .map-wrap {
+        height: 58vh;
+        min-height: 390px;
+      }
+      .food-grid, .prep-grid, .stay-grid, .day-meta { grid-template-columns: 1fr; }
+      .stay-details { grid-template-columns: 1fr; }
+      .timeline li { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 420px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      h2 {
+        font-size: 30px;
+      }
+
+      .estimate {
+        grid-template-columns: 1fr;
+      }
+    }
+    /* 古城的地标靠得很近，先给出全程示意，再按区域查看地理位置。 */
+    .hero-media { object-position: 50% 42%; }
+    .hero::after {
+      background: linear-gradient(90deg, rgba(13,31,32,.5), transparent 85%),
+                  linear-gradient(180deg, rgba(17,21,29,.01) 10%, rgba(13,26,28,.66));
+    }
+    .hero h1 { line-height: 1.12; }
+    .hero-copy { max-width: 740px; text-wrap: pretty; color: #fff; }
+    .hero-stat { min-width: 162px; background: rgba(27,35,31,.28); }
+    .hero-stat strong { font-variant-numeric: tabular-nums; }
+    .hero-stat span { color: #fff; }
+    .home { position: absolute; top: 24px; left: max(32px, (100% - 1120px) / 2); z-index: 3;
+      color: #fff; font-size: 14px; font-weight: 700; text-shadow: 0 1px 4px #0008; }
+    .hero { padding-top: 95px; }
+    .nav a.active { background: var(--green); color: white; }
+    section { scroll-margin-top: 40px; }
+    .area-switch { scroll-margin-top: 70px; display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 16px; }
+    .area-switch button { background: var(--paper); border: 1px solid var(--line); border-radius: 22px; color: var(--green);
+      padding: 7px 19px; font-size: 14px; font-weight: 700; }
+    .area-switch button[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; }
+    .map-wrap { isolation: isolate; min-height: auto; display: flex; flex-direction: column; }
+    .map-grid { align-items: start; scroll-margin-top: 80px; }
+    .image-lightbox.attachment .lightbox-image { width: min(690px, 100%); object-fit: contain; }
+    #map, .atlas { width: 100%; aspect-ratio: 720 / 640; height: auto; min-height: 0; }
+    .atlas { position: relative; background: #ede9d6 url("assets/route.svg") center / 100% 100% no-repeat;
+      border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+    [hidden] { display: none !important; }
+    .map-key { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; color: var(--muted);
+      font-size: 13px; margin: 15px 0 0; }
+    .pin { position: absolute; display: flex; align-items: center; transform: translate(-50%,-50%);
+      border-radius: 50px; color: var(--ink); background: #fffdf6; font-weight: 800; padding: 4px 12px 4px 4px;
+      border: 1px solid #ae9e79; box-shadow: 0 3px 7px #573f1a28; gap: 5px; white-space: nowrap; font-size: clamp(13px,1.18vw,17px); }
+    .pin span { display: grid; place-content: center; height: 1.68em; width: 1.68em; border-radius: 50%;
+      color: #fff; background: var(--blue); font-size: .92em; }
+    .pin::after { content:""; position: absolute; inset: -5px -2px; }
+    .pin:hover, .pin[aria-pressed="true"] { background: var(--green); border-color: white; color: white; z-index: 1; }
+    .pin[aria-pressed="true"] span, .pin:hover span { background: #fffaf2; color: var(--green); }
+    .route-status { bottom: 48px; z-index: 450; pointer-events: none; }
+    .panel-img-wrap { flex-shrink: 0; }
+    .photo-by { display: block; font-size: 11px; margin: 12px 0 0; color: var(--muted); }
+    .panel-body .tag-row:first-child { margin-top: 0; }
+    .map-grid .spot-panel { max-height: 748px; }
+    .leaflet-container { font-family: inherit; }
+    .leaflet-container section { padding: 0; }
+    .leaflet-container label { display: block; margin: 0; }
+    .leaflet-control-layers-toggle { scroll-margin-top: 80px; }
+    @media (hover: none) {
+      .day-jump button:hover:not(.active), .stay-jump a:hover:not(.active),
+      .nav a:hover:not(.active) { color: var(--muted); background: transparent; }
+    }
+    .leaflet-container a { color: var(--blue); }
+    .marker-pin.transport { background: var(--green); }
+    .leaflet-marker-icon[aria-current="true"] .marker-pin { background: var(--orange); }
+    .area-points { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
+    .area-points button { font-weight: 600; }
+    .day-jump, .stay-jump { align-self: start; }
+    .day-jump button { padding-block: 8px; }
+    .day-card .timeline strong { font-size: 14px; font-variant-numeric: tabular-nums; }
+    .timeline button { color: var(--blue); }
+    .transport-card p { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
+    .transport-card select { font-size: 15px; }
+    .leg { margin-top: 12px; padding: 12px 14px; background: #f4efe4; border-radius: var(--radius); }
+    .leg strong { display: block; color: var(--green); font-size: 21px; }
+    .leg span { font-size: 14px; }
+    .stay-layout { display: block; }
+    .stay-cities { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 15px; }
+    .stay-city, .stay-city:first-of-type { padding: 0; border: none; margin: 0; }
+    .stay-city-title { display: none; }
+    .stay-grid { display: block; height: 100%; }
+    .stay-card { height: 100%; }
+    .stay-cover { flex-shrink: 0; }
+    .stay-card .action-row { margin-top: auto; }
+    .prep-card ul { padding: 0; list-style: none; }
+    .prep-card label { display: flex; align-items: baseline; gap: 10px; color: var(--ink);
+      font-weight: 400; font-size: 15px; line-height: 1.65; cursor: pointer; }
+    .prep-card input { margin: 0; width: 16px; height: 16px; accent-color: var(--green); flex-shrink: 0; transform: translateY(3px); }
+    .prep-card input:checked + span { color: var(--muted); text-decoration: line-through; }
+    #progress { color: var(--green); font-weight: 800; }
+    .sources { margin: 24px auto; text-align: left; max-width: 760px; }
+    .sources summary { text-align: center; cursor: pointer; }
+    .sources li { margin-top: 5px; }
+    @media (min-width: 981px) {
+      .stay-jump { display: none; }
+      .stay-head { min-height: 71px; }
+      .stay-details { grid-template-rows: minmax(80px,auto) minmax(85px,auto); }
+      .map-grid .spot-panel { height: min(63vw, 738px); }
+      .day-card .timeline li { grid-template-columns: 108px minmax(0, 1fr); }
+      .rating-card { max-height: calc(100vh - 390px); min-height: 240px; }
+    }
+    @media (max-width: 980px) {
+      .map-grid { grid-template-columns: minmax(0,1fr); }
+      .stay-cities { grid-template-columns: 1fr; }
+      .stay-jump { margin: 0 0 14px; }
+      .stay-card { height: auto; }
+      .stay-grid { height: auto; }
+      .day-jump button { flex: 1 0 0; min-width: 0; }
+      .day-list-wrap, .side-stack, .map-wrap, .stay-layout, .stay-cities { min-width: 0; }
+      .two-col, .day-list-wrap { grid-template-columns: minmax(0,1fr); }
+      .pin { font-size: 16px; }
+      .map-grid .spot-panel { max-height: min(80dvh, 670px); }
+      .panel-img-wrap { height: clamp(115px,26vh,215px); }
+      .spot-panel:not(.open) { visibility: hidden; }
+    }
+    @media (max-width: 760px) {
+      .hero { min-height: 570px; padding: 84px 18px 25px; }
+      .hero::after { background: linear-gradient(180deg, #18222059, #18222021 17%, #101f22ad 76%, #0e171bba); }
+      .hero-stat { min-width: 0; padding: 10px; }
+      .hero-copy { font-size: 16px; margin-top: 14px; }
+      .hero h1 { font-size: clamp(30px, 9.25vw, 42px); }
+      .hero-inner { margin-top: 65px; }
+      .home { top: 18px; left: 18px; }
+      .eyebrow { font-size: 12px; }
+      .notice { padding: 10px 12px; }
+      .pin { font-size: clamp(10px, 3vw, 16px); gap: 3px; padding: 2px 6px 2px 2px; }
+      .area-switch { gap: 6px; }
+      .area-switch button { font-size: 13px; padding: 7px 5px; flex: 1; white-space: nowrap; }
+      .map-key { font-size: 12px; margin-top: 10px; gap: 6px; }
+      .map-wrap { height: auto; min-height: 0; }
+      #map { aspect-ratio: auto; height: 52vh; min-height: 320px; }
+      section { scroll-margin-top: 0; padding: 34px 16px; }
+      .lead { margin-bottom: 16px; }
+      .day-jump { top: 6px; margin-top: 0; border-radius: 15px; gap: 3px; }
+      .day-jump button { padding-inline: 1px; }
+      .stay-jump { top: 6px; }
+      .stay-jump a { flex: 1 0 0; }
+      .card h3 { line-height: 1.38; }
+      .card-head { gap: 8px; }
+      .nav { inset-inline: 6px; gap: 1px; padding: 6px 4px; }
+      .nav a { font-size: clamp(11px,3vw,12px); }
+    }
+    @media (max-width: 640px) {
+      .day-meta { grid-template-columns: 1fr 1fr; }
+      .day-meta div:first-child { grid-column: 1 / -1; }
+      .timeline li { gap: 4px; }
+    }
+    @media (max-width: 360px) {
+      .pin[data-spot="erhai"] { margin-left: 13px; }
+      .pin[data-spot="pagodas"] { margin-left: -5px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .spot-panel { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <a class="home" href="../index.html">‹　Amber的漂流日记</a>
+    <div id="heroMediaSlot" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">Dali &amp; Kunming · 六日路线参考</p>
+      <h1>大理 · 昆明 6 日游</h1>
+      <p class="hero-copy">住进大理古城，上苍山吃斋饭，去沙溪逛老街。在洱海边等一场日出，再坐动车到昆明，逛斗南花市，看滇池落日。</p>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>6 天 5 晚</strong><span>大理 · 昆明</span></div>
+        <div class="hero-stat"><strong>古城 / 苍山</strong><span>人文与山林</span></div>
+        <div class="hero-stat"><strong>沙溪 / 洱海</strong><span>古镇与湖光</span></div>
+        <div class="hero-stat"><strong>斗南 / 滇池</strong><span>鲜花与海鸥</span></div>
+      </div>
+      <div class="notice">公开版 · 景点、玩法、交通为路线参考，具体班次与开放时间请按出行日期查询。</div>
+    </div>
+  </header>
+
+  <nav class="nav" aria-label="页面导航">
+    <a href="#map-section" data-icon="图">路线地图</a>
+    <a href="#itinerary-section" data-icon="日">每日行程</a>
+    <a href="#stay-section" data-icon="住">住宿安排</a>
+    <a href="#food-section" data-icon="食">餐饮补给</a>
+    <a href="#prep-section" data-icon="备">提前准备</a>
+  </nav>
+
+  <main>
+    <section id="map-section">
+      <div class="inner">
+        <p class="kicker">Route Map</p>
+        <h2>从洱海到滇池</h2>
+        <p class="lead">点图上的景点看照片和玩法。切换到分区地图，可以查看景点和公共交通点的位置。</p>
+        <div class="area-switch" role="group" aria-label="切换路线图">
+          <button type="button" data-area="overview" aria-pressed="true">全程示意</button>
+          <button type="button" data-area="dali" aria-pressed="false">大理</button>
+          <button type="button" data-area="shaxi" aria-pressed="false">沙溪</button>
+          <button type="button" data-area="kunming" aria-pressed="false">昆明</button>
+        </div>
+        <div class="map-grid">
+          <div class="map-wrap">
+            <div class="atlas" id="atlas" role="group" aria-label="大理、沙溪、昆明行程示意图"></div>
+            <div id="map" role="application" aria-label="大理昆明分区地图" hidden></div>
+            <div class="route-status" id="routeStatus" role="status"></div>
+            <div class="map-key" id="mapKey"></div>
+            <div class="area-points" id="areaPoints" hidden></div>
+          </div>
+          <aside class="spot-panel" aria-live="polite">
+            <button class="sheet-close" type="button" aria-label="关闭景点详情" onclick="closeSpotSheet()">×</button>
+            <div class="panel-img-wrap" id="panelImageWrap">
+              <button class="carousel-button prev" type="button" aria-label="上一张图片" onclick="shiftSpotImage(-1)">‹</button>
+              <div class="panel-img" id="panelImage"></div>
+              <button class="carousel-button next" type="button" aria-label="下一张图片" onclick="shiftSpotImage(1)">›</button>
+              <div class="carousel-dots" id="panelImageDots" aria-label="景点图片分页"></div>
+            </div>
+            <div class="panel-body" id="panelBody"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="itinerary-section">
+      <div class="inner">
+        <p class="kicker">Daily Plan</p>
+        <h2>每日行程</h2>
+        <p class="lead">六日路线按推荐游玩顺序排列，实际出行时间请自行安排。</p>
+        <div class="two-col">
+          <div class="day-list-wrap">
+            <nav class="day-jump" id="dayJump" aria-label="分天导览"></nav>
+            <div class="route-list" id="dayList"></div>
+          </div>
+          <aside class="side-stack">
+            <div class="transport-card">
+              <h3>交通速查</h3>
+              <select id="legSelect" aria-label="选择交通班次">
+                <option>抵达大理</option>
+                <option>古城 ⇄ 沙溪</option>
+                <option selected>大理 → 昆明南</option>
+                <option>昆明返程</option>
+              </select>
+              <div class="leg" id="estimateBox" aria-live="polite"></div>
+            </div>
+            <div class="rating-card" id="ratingPanel" aria-live="polite"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="stay-section">
+      <div class="inner">
+        <p class="kicker">Where to Stay</p>
+        <h2>住宿区域参考</h2>
+        <p class="lead">可按游玩路线选择古城、洱海西岸或昆明市区住宿。</p>
+        <div class="stay-layout">
+          <nav class="stay-jump" id="stayJump" aria-label="住宿城市快捷定位"></nav>
+          <div class="stay-cities" id="stayCities"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="food-section">
+      <div class="inner">
+        <p class="kicker">Local Eats</p>
+        <h2>在大理和沙溪吃什么</h2>
+        <p class="lead">古城晚饭去北门，苍山午饭吃斋，沙溪的三家小店留着到街上再挑。</p>
+        <div class="food-grid" id="foodGrid"></div>
+      </div>
+    </section>
+
+    <section id="prep-section">
+      <div class="inner">
+        <p class="kicker">Trip Checklist</p>
+        <h2>出发与换乘清单</h2>
+        <p class="lead">出行前按需要核对公共交通与景区信息，勾选进度保存在当前浏览器。<span id="progress" role="status"></span></p>
+        <div class="prep-grid" id="prepGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="图片预览" onclick="closeImageLightbox(event)">
+    <button class="lightbox-close" type="button" aria-label="关闭图片预览" onclick="closeImageLightbox(event)">×</button>
+    <button class="lightbox-nav prev" type="button" aria-label="上一张图片" onclick="shiftLightboxImage(-1, event)">‹</button>
+    <img class="lightbox-image" id="lightboxImage" alt="">
+    <video class="lightbox-video" id="lightboxVideo" controls playsinline></video>
+    <button class="lightbox-nav next" type="button" aria-label="下一张图片" onclick="shiftLightboxImage(1, event)">›</button>
+    <div class="lightbox-dots" id="lightboxDots" aria-label="放大图片分页"></div>
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <footer>
+    <details class="sources"><summary>查看图片与地点来源</summary><ul id="credits"></ul></details>
+    大理 · 昆明旅行攻略　公开分享版</footer>
+
+  <script>
+    const heroMedia = {
+      "src": "assets/erhai-sunrise.jpg",
+      "poster": "",
+      "alt": "清晨的洱海，海鸥从金色的湖面上飞过"
+};
+
+    const spots = [
+  {
+    "id": "pagodas",
+    "name": "崇圣寺三塔",
+    "type": "spot",
+    "area": "dali",
+    "day": 1,
+    "time": "第 1 天 · 午后",
+    "lat": 25.7084889,
+    "lng": 100.1459389,
+    "stay": "2–3 小时",
+    "features": [
+      "千寻塔",
+      "苍山",
+      "倒影"
+    ],
+    "intro": "三塔在大理古城西北，背后是苍山。午睡后再出发，先坐景区车上山，把三塔和倒影留在下山路上。",
+    "play": "走到聚影池旁，找个能把塔尖和水面一起收入画面的位置。",
+    "note": "午后出门先看当天的入园和景区车时间，不必赶着走完全程。",
+    "ratings": {
+      "nature": 7,
+      "culture": 10,
+      "weather": 4,
+      "stamina": 4
+    },
+    "image": "assets/dali-pagodas.jpg",
+    "images": [
+      {
+        "src": "assets/dali-pagodas.jpg",
+        "caption": "苍山下的崇圣寺三塔",
+        "photoCredit": "Jackiejackie123123 · CC BY-SA 4.0",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:Three_Pagodas_of_the_Chongsheng_Temple.jpg"
+      },
+      {
+        "src": "assets/dali-pagodas-pond.jpg",
+        "caption": "从聚影池望向三塔",
+        "photoCredit": "Ngguls · CC BY-SA 4.0",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:20260223_Dali_Chongsheng_Temple,_viewing_the_Three_Pagodas_and_their_reflections_from_the_Juying_Pool_02.jpg"
+      }
+    ],
+    "imageSourceType": "wikipedia",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Three_Pagodas_of_the_Chongsheng_Temple.jpg",
+    "photoCredit": "Jackiejackie123123 · CC BY-SA 4.0",
+    "infoSource": "https://zh.wikipedia.org/wiki/崇圣寺三塔",
+    "query": "崇圣寺三塔文化旅游区"
+  },
+  {
+    "id": "market",
+    "name": "北门菜市场",
+    "type": "spot",
+    "area": "dali",
+    "day": 1,
+    "time": "第 1 天 · 晚饭",
+    "lat": 25.70115,
+    "lng": 100.155831,
+    "stay": "30–60 分钟",
+    "features": [
+      "大理小吃",
+      "晚饭"
+    ],
+    "intro": "从三塔回古城，在北门一带解决晚饭。把想尝的小吃分着吃，还能给饭后逛古城留点胃口。",
+    "play": "看看有没有喜洲粑粑、红英小吃、九嬢稀豆粉、杨记烤饵块和玉米大叔。",
+    "note": "晚到时摊位可能已经收摊，就在北门附近找家还开着的店。",
+    "ratings": {
+      "nature": 2,
+      "culture": 8,
+      "weather": 2,
+      "stamina": 2
+    },
+    "images": [
+      {
+        "src": "assets/dali-beimen.jpg",
+        "caption": "北门菜市场街景",
+        "photoCredit": "Serenity_678_Johnson · Trip.com",
+        "photoSource": "https://hk.trip.com/moments/detail/dali-1445616-123726667/"
+      }
+    ],
+    "imageSourceType": "web",
+    "infoSource": "https://www.amap.com/place/B0FFI12RQH",
+    "query": "大理古城北门大菜市场",
+    "image": "assets/dali-beimen.jpg",
+    "photoCredit": "Serenity_678_Johnson · Trip.com",
+    "photoSource": "https://hk.trip.com/moments/detail/dali-1445616-123726667/"
+  },
+  {
+    "id": "oldtown",
+    "name": "大理古城",
+    "type": "spot",
+    "area": "dali",
+    "day": 1,
+    "time": "第 1 天 · 晚上",
+    "lat": 25.693889,
+    "lng": 100.161128,
+    "stay": "1–2 小时",
+    "features": [
+      "古城夜色",
+      "散步"
+    ],
+    "intro": "晚饭后从北门往城里走，沿街看看白墙青瓦和渐次亮起的灯。",
+    "play": "以五华楼为散步的参考点，走累了就往三月街方向回。",
+    "note": "地图标在五华楼。去沙溪的大巴要在古城西边的苍山门附近乘坐。",
+    "ratings": {
+      "nature": 4,
+      "culture": 9,
+      "weather": 2,
+      "stamina": 3
+    },
+    "images": [
+      {
+        "src": "assets/dali-old-town.jpg",
+        "caption": "暮色中的大理古城",
+        "photoCredit": "Ngguls · CC BY-SA 4.0",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:20260223_Dali_Old_Town_27.jpg"
+      }
+    ],
+    "imageSourceType": "wikipedia",
+    "infoSource": "https://zh.wikipedia.org/wiki/大理镇",
+    "query": "大理古城五华楼",
+    "locationSource": "https://www.amap.com/place/B036800DK2",
+    "image": "assets/dali-old-town.jpg",
+    "photoCredit": "Ngguls · CC BY-SA 4.0",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:20260223_Dali_Old_Town_27.jpg"
+  },
+  {
+    "id": "jizhao",
+    "name": "寂照庵",
+    "type": "spot",
+    "area": "dali",
+    "day": 2,
+    "time": "第 2 天 · 午间",
+    "lat": 25.646321,
+    "lng": 100.163717,
+    "stay": "1–2 小时",
+    "features": [
+      "苍山",
+      "花木庭院",
+      "斋饭"
+    ],
+    "intro": "藏在苍山林间的小庵，院子里种着许多多肉和花草。赶在午饭前到，逛一圈再吃斋饭。",
+    "play": "打车到苍山感通索道停车场，再按现场指引换乘或步行。往返车记录价为每人 30 元。",
+    "note": "先问清当天供斋时间。午后要转去中和索道，两个索道的入口不同。",
+    "ratings": {
+      "nature": 8,
+      "culture": 7,
+      "weather": 4,
+      "stamina": 5
+    },
+    "image": "assets/dali-jizhao.jpg",
+    "images": [
+      {
+        "src": "assets/dali-jizhao.jpg",
+        "caption": "寂照庵大雄宝殿",
+        "photoCredit": "Kcx36 · CC BY-SA 4.0",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:寂照庵大雄宝殿.jpg"
+      }
+    ],
+    "imageSourceType": "wikipedia",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:寂照庵大雄宝殿.jpg",
+    "photoCredit": "Kcx36 · CC BY-SA 4.0",
+    "infoSource": "https://www.visityunnanchina.com/attractions/cultural-attractions/dalis-jizhao-temple",
+    "query": "大理寂照庵",
+    "locationSource": "https://www.amap.com/place/B0FFFSA0F3"
+  },
+  {
+    "id": "zhonghe",
+    "name": "中和寺",
+    "type": "spot",
+    "area": "dali",
+    "day": 2,
+    "time": "第 2 天 · 下午",
+    "lat": 25.68681,
+    "lng": 100.13041,
+    "stay": "1–2 小时",
+    "features": [
+      "中和索道",
+      "山林",
+      "远眺洱海"
+    ],
+    "intro": "中和寺在苍山半山，坐中和索道穿过松林，上山后就近逛寺院，换个角度看古城和洱海。",
+    "play": "从感通片区下山，重新打车到中和索道下站。沿山道走一小段，再乘索道返回。",
+    "note": "乘索道前确认返程末班和当天运行情况，留出下山时间。",
+    "ratings": {
+      "nature": 9,
+      "culture": 7,
+      "weather": 7,
+      "stamina": 4
+    },
+    "image": "assets/dali-zhonghe.jpg",
+    "images": [
+      {
+        "src": "assets/dali-zhonghe.jpg",
+        "caption": "苍山中和寺",
+        "photoCredit": "Pavel Špindler · CC BY 3.0",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:Dali_-_chr%C3%A1m_Zhonghe_Si_-_panoramio_%282%29.jpg"
+      }
+    ],
+    "imageSourceType": "wikipedia",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Dali_-_chr%C3%A1m_Zhonghe_Si_-_panoramio_%282%29.jpg",
+    "photoCredit": "Pavel Špindler · CC BY 3.0",
+    "infoSource": "https://www.dalitravel.cn/content/read/234.html",
+    "query": "大理苍山中和寺",
+    "locationSource": "https://mapcarta.com/W285046195"
+  },
+  {
+    "id": "shaxi",
+    "name": "沙溪古镇",
+    "type": "spot",
+    "area": "shaxi",
+    "day": 3,
+    "time": "第 3 天",
+    "lat": 26.31966,
+    "lng": 99.85151,
+    "stay": "留出一天",
+    "features": [
+      "茶马古道",
+      "寺登街",
+      "玉津桥"
+    ],
+    "intro": "坐大巴到剑川沙溪，在古戏台旁的树下歇一会儿，再沿着石板巷走到玉津桥。",
+    "play": "先逛四方街和古戏台，吃完午饭再去黑潓江边走走。三娘食坊、不晚小吃、大众饮食任选一家。",
+    "note": "图钉在古镇中心。大巴站名为“沙溪古镇（云海山影停车场）”，返程看准车票上的上车点。",
+    "ratings": {
+      "nature": 7,
+      "culture": 10,
+      "weather": 4,
+      "stamina": 4
+    },
+    "image": "assets/shaxi-stage.jpg",
+    "images": [
+      {
+        "src": "assets/shaxi-stage.jpg",
+        "caption": "沙溪四方街与古戏台",
+        "photoCredit": "Jingzhe_hkc · CC BY-SA 3.0",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:兴教寺（戏台及广场）.JPG"
+      },
+      {
+        "src": "assets/shaxi-lane.jpg",
+        "caption": "沙溪石板巷",
+        "photoCredit": "Matthieu Lelievre · CC BY-SA 2.0",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:剑川沙溪古镇_08.jpg"
+      }
+    ],
+    "imageSourceType": "wikipedia",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:兴教寺（戏台及广场）.JPG",
+    "photoCredit": "Jingzhe_hkc · CC BY-SA 3.0",
+    "infoSource": "https://www.ynxc.gov.cn/html/2026/whxdfocus_0909/3037273.html",
+    "query": "剑川沙溪古镇四方街",
+    "locationSource": "https://commons.wikimedia.org/wiki/Category:Xingjiao_Temple_(Jianchuan)"
+  },
+  {
+    "id": "erhai",
+    "name": "洱海 · 马久邑",
+    "type": "spot",
+    "area": "dali",
+    "day": 4,
+    "time": "第 4–5 天",
+    "lat": 25.74,
+    "lng": 100.17,
+    "stay": "一晚一早",
+    "features": [
+      "洱海西岸",
+      "湖边散步",
+      "日出"
+    ],
+    "intro": "马久邑村在洱海西岸，沿湖散步，清晨看山脊上的第一道光。",
+    "play": "沿公共生态廊道寻找开阔的观景点，实际日出时刻以日期和天气为准。",
+    "note": "地图为村庄附近的参考点。日出配图摄于洱海龙龛一带，无需特意绕行。",
+    "ratings": {
+      "nature": 10,
+      "culture": 5,
+      "weather": 9,
+      "stamina": 2
+    },
+    "image": "assets/erhai-sunrise.jpg",
+    "images": [
+      {
+        "src": "assets/erhai-sunrise.jpg",
+        "caption": "洱海日出 · 龙龛一带",
+        "photoCredit": "Trip.com · 洱海日出游记",
+        "photoSource": "https://sg.trip.com/moments/theme/poi-longkan-pier-viewing-platform-69415787-sunrise-watching-990211/"
+      },
+      {
+        "src": "assets/erhai-lakeside.jpg",
+        "caption": "洱海生态廊道沿岸",
+        "photoCredit": "携程攻略 · 洱海生态廊道",
+        "photoSource": "https://you.ctrip.com/sight/dalicity1445616/125707742.html"
+      }
+    ],
+    "imageSourceType": "web",
+    "photoSource": "https://sg.trip.com/moments/theme/poi-longkan-pier-viewing-platform-69415787-sunrise-watching-990211/",
+    "photoCredit": "Trip.com · 洱海日出游记",
+    "infoSource": "https://zh.wikipedia.org/wiki/洱海",
+    "query": "大理马久邑村"
+  },
+  {
+    "id": "dounan",
+    "name": "斗南花市",
+    "type": "spot",
+    "area": "kunming",
+    "day": 5,
+    "time": "第 5 天 · 晚上",
+    "lat": 24.90548,
+    "lng": 102.78644,
+    "stay": "1–2 小时",
+    "features": [
+      "鲜切花",
+      "夜市",
+      "买花"
+    ],
+    "intro": "从昆明南站可前往斗南花市，看晚间的鲜花交易；成束的玫瑰和各色花材摆满摊位。",
+    "play": "先沿过道看一圈，问清是一枝还是一束的价格，再决定带哪一束走。",
+    "note": "前往前先查交易时间；若需要带走鲜花，可询问包装和寄送方式。",
+    "ratings": {
+      "nature": 4,
+      "culture": 9,
+      "weather": 1,
+      "stamina": 3
+    },
+    "image": "assets/dounan-flowers.jpg",
+    "images": [
+      {
+        "src": "assets/dounan-flowers.jpg",
+        "caption": "斗南花市的成束鲜花",
+        "photoCredit": "drnan tu · CC BY-SA 2.0",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:昆明斗南花卉市场_(8512714102).jpg"
+      },
+      {
+        "src": "assets/dounan-hall.jpg",
+        "caption": "斗南花卉市场交易大厅",
+        "photoCredit": "瑞丽江的河水 · CC BY-SA 4.0",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:昆明斗南花卉市场02.jpg"
+      }
+    ],
+    "imageSourceType": "wikipedia",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:昆明斗南花卉市场_(8512714102).jpg",
+    "photoCredit": "drnan tu · CC BY-SA 2.0",
+    "infoSource": "https://www.ynxc.gov.cn/html/2025/focus_0403/3022248.html",
+    "query": "斗南花卉市场",
+    "locationSource": "https://mapcarta.com/W1167253062"
+  },
+  {
+    "id": "haihong",
+    "name": "海洪湿地",
+    "type": "spot",
+    "area": "kunming",
+    "day": 6,
+    "time": "第 6 天 · 傍晚",
+    "lat": 24.9578,
+    "lng": 102.683,
+    "stay": "1–2 小时",
+    "features": [
+      "滇池",
+      "红嘴鸥",
+      "落日"
+    ],
+    "intro": "行程的最后一站在滇池边。冬天的红嘴鸥飞过水面，岸边有一片水杉林，日落前可以边走边看。",
+    "play": "沿湿地步道走一段，再到视野开阔的岸边看海鸥；日落时间按当日日期查询。",
+    "note": "提前确认最后入园及闭园时间，为返程留出充足余量。",
+    "ratings": {
+      "nature": 10,
+      "culture": 3,
+      "weather": 9,
+      "stamina": 3
+    },
+    "image": "assets/haihong-sunset.webp",
+    "images": [
+      {
+        "src": "assets/haihong-sunset.webp",
+        "caption": "海洪湿地落日与海鸥",
+        "photoCredit": "Trip.com · 海洪湿地图库",
+        "photoSource": "https://my.trip.com/travel-guide/attraction/kunming/haihong-wetland-112647020/"
+      },
+      {
+        "src": "assets/haihong-dianchi-gull.jpg",
+        "caption": "滇池畔的红嘴鸥",
+        "photoCredit": "张元柏 · CC BY-SA 3.0",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:2011_云南_昆明_滇池-海鸥_-_panoramio.jpg"
+      }
+    ],
+    "imageSourceType": "web",
+    "photoSource": "https://my.trip.com/travel-guide/attraction/kunming/haihong-wetland-112647020/",
+    "photoCredit": "Trip.com · 海洪湿地图库",
+    "infoSource": "https://www.ynxc.gov.cn/html/2024/dongtailunbo_1022/3028401.html",
+    "query": "海洪湿地公园",
+    "locationSource": "https://mapcarta.com/W1060951333"
+  }
+];
+
+    const hotels = [];
+
+    const route = [
+  "dali_airport",
+  "pagodas",
+  "market",
+  "oldtown",
+  "gantong",
+  "jizhao",
+  "gantong",
+  "cable",
+  "zhonghe",
+  "cable",
+  "gate",
+  "parking",
+  "shaxi",
+  "parking",
+  "gate",
+  "erhai",
+  "dali_station",
+  "kunming_south",
+  "dounan",
+  "haihong",
+  "kunming_airport"
+];
+
+    const routeSegments = [
+  {
+    "mode": "drive",
+    "ids": [
+      "dali_airport",
+      "pagodas",
+      "market"
+    ]
+  },
+  {
+    "mode": "walk",
+    "ids": [
+      "market",
+      "oldtown"
+    ]
+  },
+  {
+    "mode": "drive",
+    "ids": [
+      "oldtown",
+      "gantong"
+    ]
+  },
+  {
+    "mode": "walk",
+    "ids": [
+      "gantong",
+      "jizhao"
+    ]
+  },
+  {
+    "mode": "drive",
+    "ids": [
+      "gantong",
+      "cable"
+    ]
+  },
+  {
+    "mode": "cable",
+    "ids": [
+      "cable",
+      "zhonghe"
+    ]
+  },
+  {
+    "mode": "drive",
+    "ids": [
+      "cable",
+      "gate"
+    ]
+  },
+  {
+    "mode": "bus",
+    "ids": [
+      "gate",
+      "parking"
+    ]
+  },
+  {
+    "mode": "walk",
+    "ids": [
+      "parking",
+      "shaxi"
+    ]
+  },
+  {
+    "mode": "drive",
+    "ids": [
+      "oldtown",
+      "erhai",
+      "dali_station"
+    ]
+  },
+  {
+    "mode": "rail",
+    "ids": [
+      "dali_station",
+      "kunming_south"
+    ]
+  },
+  {
+    "mode": "drive",
+    "ids": [
+      "kunming_south",
+      "dounan",
+      "haihong",
+      "kunming_airport"
+    ]
+  }
+];
+
+    const spotInsights = {
+  "pagodas": {
+    "unique": "高大的千寻塔在前，两座小塔分列后方。站到侧面，三座塔的前后距离就显出来了。",
+    "history": "三塔是南诏至大理国时期留下的砖塔。千寻塔有十六层密檐，南北两座小塔则是楼阁式。"
+  },
+  "shaxi": {
+    "unique": "四方街一侧是古戏台，对面是兴教寺。顺着石板路往东走，街巷渐渐让位给河边的田野。",
+    "history": "沙溪曾是茶马古道上的集市，寺登街留下的戏台、铺面和马店，都是商旅往来的痕迹。"
+  },
+  "erhai": {
+    "unique": "沿西岸往东看，远山在晨光里先露出轮廓，随后湖面才慢慢亮起来。",
+    "history": "洱海是大理的高原淡水湖，南北长、东西窄。马久邑在西岸，村落与湖水之间是一段生态廊道。"
+  },
+  "dounan": {
+    "unique": "同一种花在不同摊位能看到好几种颜色。留心整束的包装与分级，挑一束适合带走的花。",
+    "history": "斗南从村庄里的鲜花买卖发展成大型鲜切花交易市场。晚间到访，除了买花，还能看看花商如何打包和出货。"
+  }
+};
+
+    const days = [
+  {
+    "day": 1,
+    "date": "",
+    "weekday": "",
+    "title": "抵达大理，三塔与古城",
+    "base": "大理古城",
+    "lat": 25.694,
+    "lng": 100.161,
+    "sunrise": "按日期查询",
+    "sunset": "按日期查询",
+    "alerts": [
+      "出发前确认三塔开放和景区车时间"
+    ],
+    "transport": "抵达大理后前往古城",
+    "timeline": [
+      [
+        "抵达",
+        "到达大理后前往古城，先休息。"
+      ],
+      [
+        "午后",
+        "崇圣寺三塔，视开放时间坐景区车上山，下山慢慢逛。",
+        "pagodas"
+      ],
+      [
+        "晚饭",
+        "北门菜市场，边走边找小吃。",
+        "market"
+      ],
+      [
+        "饭后",
+        "散步逛大理古城。",
+        "oldtown"
+      ]
+    ]
+  },
+  {
+    "day": 2,
+    "date": "",
+    "weekday": "",
+    "title": "苍山上的两座寺院",
+    "base": "大理古城",
+    "lat": 25.6463,
+    "lng": 100.1637,
+    "sunrise": "按日期查询",
+    "sunset": "按日期查询",
+    "alerts": [
+      "确认供斋时间、索道上行与下行末班"
+    ],
+    "transport": "感通片区 → 中和索道",
+    "timeline": [
+      [
+        "上午",
+        "到苍山感通索道停车场，按现场指引乘车。"
+      ],
+      [
+        "午饭",
+        "上寂照庵看看花草，吃一顿斋饭。",
+        "jizhao"
+      ],
+      [
+        "下午",
+        "前往中和索道，视运行时间安排上山。"
+      ],
+      [
+        "上山后",
+        "逛中和寺，沿途找一处能望见古城和洱海的地方。",
+        "zhonghe"
+      ],
+      [
+        "傍晚",
+        "下山回古城吃晚饭。"
+      ]
+    ]
+  },
+  {
+    "day": 3,
+    "date": "",
+    "weekday": "",
+    "title": "沙溪古镇一日往返",
+    "base": "大理古城",
+    "lat": 26.31966,
+    "lng": 99.85151,
+    "sunrise": "按日期查询",
+    "sunset": "按日期查询",
+    "transport": "大理古城 ⇄ 沙溪 · 大巴",
+    "alerts": [
+      "上车点和班次以订单为准"
+    ],
+    "timeline": [
+      [
+        "出发前",
+        "核对车票上的往返班次和站点。"
+      ],
+      [
+        "白天",
+        "从寺登街走到四方街，留时间到黑潓江边散步。",
+        "shaxi"
+      ],
+      [
+        "午饭",
+        "三娘食坊、不晚小吃、大众饮食，沿途挑一家。"
+      ],
+      [
+        "返程",
+        "按车票时间回大理，留足步行到停车场的时间。"
+      ]
+    ]
+  },
+  {
+    "day": 4,
+    "date": "",
+    "weekday": "",
+    "title": "洱海西岸慢游",
+    "base": "洱海西岸",
+    "lat": 25.74,
+    "lng": 100.17,
+    "sunrise": "按日期查询",
+    "sunset": "按日期查询",
+    "transport": "大理古城 → 洱海西岸",
+    "alerts": [],
+    "timeline": [
+      [
+        "午后",
+        "前往洱海西岸，沿湖慢慢逛。",
+        "erhai"
+      ],
+      [
+        "傍晚",
+        "顺路选好看日出的开阔位置。"
+      ]
+    ]
+  },
+  {
+    "day": 5,
+    "date": "",
+    "weekday": "",
+    "title": "洱海日出，昆明买花",
+    "base": "昆明市区",
+    "lat": 24.90548,
+    "lng": 102.78644,
+    "sunrise": "按日期查询",
+    "sunset": "按日期查询",
+    "transport": "大理站 → 昆明南站 · 动车",
+    "alerts": [
+      "提前核对车次，并确认花市营业与寄存安排"
+    ],
+    "timeline": [
+      [
+        "清晨",
+        "沿洱海西岸看日出，留时间慢慢休息。",
+        "erhai"
+      ],
+      [
+        "中午",
+        "吃午饭，湖边散步。"
+      ],
+      [
+        "下午",
+        "前往大理站，乘动车至昆明。"
+      ],
+      [
+        "晚上",
+        "逛斗南花市，看看鲜花分级与交易，挑一束喜欢的花。",
+        "dounan"
+      ]
+    ]
+  },
+  {
+    "day": 6,
+    "date": "",
+    "weekday": "",
+    "title": "海洪湿地看落日",
+    "base": "昆明市区",
+    "lat": 24.9578,
+    "lng": 102.683,
+    "sunrise": "按日期查询",
+    "sunset": "按日期查询",
+    "transport": "昆明市区 → 海洪湿地",
+    "alerts": [
+      "确认湿地最后入园时间，为返程预留余量"
+    ],
+    "timeline": [
+      [
+        "白天",
+        "在昆明市区休闲。"
+      ],
+      [
+        "傍晚前",
+        "去海洪湿地看海鸥，沿滇池岸边散步。",
+        "haihong"
+      ],
+      [
+        "返程",
+        "依据日落、景区开放及后续交通时间灵活安排。"
+      ]
+    ]
+  }
+];
+
+    const foods = [
+  {
+    "area": "大理古城",
+    "type": "路线推荐",
+    "title": "北门菜市场",
+    "text": "第一顿晚饭从北门附近开始。想吃热的，找杨记烤饵块或喜洲粑粑。还可以留意红英小吃、九嬢稀豆粉和玉米大叔。",
+    "budget": "晚饭 · 小吃"
+  },
+  {
+    "area": "苍山",
+    "type": "路线推荐",
+    "title": "寂照庵斋饭",
+    "text": "把斋饭安排在午间。先到感通索道停车场，上山逛院子、吃午饭，下山再打车去中和索道。",
+    "budget": "午饭 · 素菜"
+  },
+  {
+    "area": "沙溪古镇",
+    "type": "路线推荐",
+    "title": "老街上挑一家小店",
+    "text": "三娘食坊、不晚小吃、大众饮食都在备选里。看看哪家顺路、排队短，吃完再去河边走走。",
+    "budget": "午饭 · 任选一家"
+  }
+];
+
+    const staySections = [];
+
+    const prep = [
+  {
+    "title": "出发前",
+    "items": [
+      "检查交通方式、景区营业时间与天气。",
+      "准备随身证件、充电宝和保暖衣物。"
+    ]
+  },
+  {
+    "title": "苍山与沙溪",
+    "items": [
+      "确认供斋及索道上行、下行末班。",
+      "核对往返车票与上车点。"
+    ]
+  },
+  {
+    "title": "洱海与昆明",
+    "items": [
+      "按需确认日出日落时间、景区入园时间。",
+      "查询花市开放时间，安排行李寄存与返程。"
+    ]
+  }
+];
+
+    const stops = [
+  {
+    "id": "dali_airport",
+    "name": "大理凤仪机场 T2",
+    "area": "dali",
+    "type": "transport",
+    "lat": 25.65111,
+    "lng": 100.31833,
+    "time": "机场公共交通",
+    "source": "https://zh.wikipedia.org/wiki/大理凤仪机场"
+  },
+  {
+    "id": "gantong",
+    "name": "苍山感通索道停车场",
+    "area": "dali",
+    "type": "transport",
+    "lat": 25.647806,
+    "lng": 100.168585,
+    "time": "寂照庵交通参考",
+    "source": "https://www.amap.com/place/B0FFG258KJ"
+  },
+  {
+    "id": "cable",
+    "name": "中和索道下站",
+    "area": "dali",
+    "type": "transport",
+    "lat": 25.697047,
+    "lng": 100.141619,
+    "time": "中和索道上行",
+    "source": "https://www.openstreetmap.org/way/43541764"
+  },
+  {
+    "id": "gate",
+    "name": "苍山门（三月街公交站）",
+    "area": "dali",
+    "type": "transport",
+    "lat": 25.697566,
+    "lng": 100.154378,
+    "time": "沙溪公共交通参考",
+    "source": "https://www.amap.com/place/BV10438965"
+  },
+  {
+    "id": "parking",
+    "name": "云海山影停车场附近",
+    "query": "剑川沙溪云海山影停车场",
+    "type": "transport",
+    "area": "shaxi",
+    "lat": 26.32395,
+    "lng": 99.85013,
+    "time": "沙溪公共交通参考",
+    "source": "https://hotels.ctrip.com/hotels/113615799.html"
+  },
+  {
+    "id": "dali_station",
+    "name": "大理站",
+    "area": "dali",
+    "type": "transport",
+    "lat": 25.5925944,
+    "lng": 100.2503917,
+    "time": "前往昆明方向",
+    "source": "https://zh.wikipedia.org/wiki/大理站"
+  },
+  {
+    "id": "kunming_south",
+    "name": "昆明南站",
+    "area": "kunming",
+    "type": "transport",
+    "lat": 24.8731194,
+    "lng": 102.8602361,
+    "time": "前往花市方向",
+    "source": "https://zh.wikipedia.org/wiki/昆明南站"
+  },
+  {
+    "id": "kunming_airport",
+    "name": "昆明长水国际机场 T1",
+    "area": "kunming",
+    "type": "transport",
+    "lat": 25.09917,
+    "lng": 102.92667,
+    "time": "机场公共交通",
+    "source": "https://zh.wikipedia.org/wiki/昆明长水国际机场"
+  }
+];
+    const allPlaces = [...spots, ...hotels, ...stops];
+    let map;
+    let selectedId = "pagodas";
+    let selectedImageIndex = 0;
+    let touchStartX = 0;
+    let lightboxTouchStartX = 0;
+    let currentArea = "overview";
+    let mapLoading;
+    const markers = new Map();
+
+    function displayName(item) {
+      return item.zh ? `${item.name}｜${item.zh}` : item.name;
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? "").replace(/[&<>"']/g, (char) => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+      }[char]));
+    }
+
+    function textToHtml(value) {
+      return escapeHtml(value).replace(/\n/g, "<br>");
+    }
+
+    function amapUrl(item) {
+      const city = item.area === "kunming" ? "昆明市" : "大理白族自治州";
+      return "https://uri.amap.com/search?" + new URLSearchParams({
+        keyword: item.query || item.name, city, view: "map", src: "amber-trip"
+      });
+    }
+
+    function appleMapsUrl(item) {
+      return "https://maps.apple.com/?" + new URLSearchParams({
+        q: item.query || item.name, ll: item.lat + "," + item.lng
+      });
+    }
+
+    function initAtlas() {
+      // 图钉与本地示意图使用同一组设计坐标，分区地图则使用经纬度。
+      const anchors = {
+        pagodas: [270,193], market: [308,263], oldtown: [321,333],
+        jizhao: [190,404], zhonghe: [117,310], shaxi: [203,72],
+        erhai: [470,170], dounan: [583,564], haihong: [525,444]
+      };
+      const atlas = document.getElementById("atlas");
+      for (const [i, spot] of spots.entries()) {
+        const [x, y] = anchors[spot.id];
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "pin";
+        button.style.left = x / 720 * 100 + "%";
+        button.style.top = y / 640 * 100 + "%";
+        button.dataset.spot = spot.id;
+        button.innerHTML = `<span>${i + 1}</span>${spot.name}`;
+        button.onclick = () => selectSpot(spot.id);
+        atlas.append(button);
+      }
+      document.querySelectorAll("[data-area]").forEach(button => {
+        button.onclick = () => changeArea(button.dataset.area);
+      });
+      changeArea("overview");
+    }
+
+    function highlightSpot() {
+      document.querySelectorAll("[data-spot]").forEach(el => {
+        el.setAttribute("aria-pressed", String(el.dataset.spot === selectedId));
+      });
+      markers.forEach((marker, id) => {
+        marker.getElement()?.setAttribute("aria-current", String(selectedId === id));
+        marker.setZIndexOffset(id === selectedId ? 1000 : 0);
+      });
+    }
+
+    async function changeArea(area) {
+      currentArea = area;
+      const overview = area === "overview";
+      document.getElementById("atlas").hidden = !overview;
+      document.getElementById("map").hidden = overview;
+      const list = document.getElementById("areaPoints");
+      list.hidden = overview;
+      document.querySelectorAll("[data-area]").forEach(button => {
+        button.setAttribute("aria-pressed", String(button.dataset.area === area));
+      });
+      document.getElementById("mapKey").textContent = overview
+        ? "橙线为当地行程，蓝色虚线为动车。示意图未按比例绘制。"
+        : "数字为景点，站为交通点。连线和点位仅供参考。";
+      setRouteStatus("", false, false);
+      if (overview) return;
+      const local = allPlaces.filter(item => item.area === area);
+      list.replaceChildren();
+      for (const place of local) {
+        const btn = document.createElement("button");
+        btn.className = "action-link";
+        btn.textContent = place.name;
+        btn.onclick = () => {
+          if (place.type === "spot") selectSpot(place.id);
+          if (map) {
+            map.setView([place.lat, place.lng], Math.max(map.getZoom(), 15), { animate: false });
+            markers.get(place.id)?.openPopup();
+          } else if (place.type !== "spot") {
+            window.open(amapUrl(place), "_blank", "noopener");
+          }
+        };
+        list.append(btn);
+      }
+      if (currentSpot().area !== area) selectSpot(local[0].id, false);
+      if (!map) {
+        try {
+          if (!mapLoading) mapLoading = loadLeaflet();
+          await mapLoading;
+          if (currentArea !== area) return;
+          if (!map) initMap();
+        } catch {
+          mapLoading = undefined;
+          if (currentArea === area) renderMapUnavailable();
+          return;
+        }
+      }
+      map.closePopup();
+      map.invalidateSize();
+      setRouteStatus("正在加载分区底图…");
+      fitMapToArea();
+      highlightSpot();
+      if (document.querySelector("#map .leaflet-tile-loaded")) setRouteStatus("", false, false);
+    }
+
+    function setRouteStatus(message, warning = false, visible = true) {
+      const status = document.getElementById("routeStatus");
+      if (!status) return;
+      status.textContent = message;
+      status.classList.toggle("warning", warning);
+      status.classList.toggle("show", visible);
+    }
+
+    function iconFor(item, label) {
+      return L.divIcon({
+        className: "",
+        html: `<div class="marker-pin ${item.type}"><span>${label}</span></div>`,
+        iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28]
+      });
+    }
+
+    function initMap() {
+      const container = document.getElementById("map");
+      container.classList.remove("map-fallback");
+      container.replaceChildren();
+      map = L.map("map", { scrollWheelZoom: false, zoomSnap: .25 });
+      const topo = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
+        maxZoom: 18, maxNativeZoom: 13, attribution: "Tiles &copy; Esri"
+      });
+      const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+      });
+      osm.addTo(map);
+      L.control.layers({ "地形地图": topo, "街道地图": osm }, null, { position: "topleft" }).addTo(map);
+      for (const tiles of [topo, osm]) {
+        tiles.on("load", () => {
+          if (!map.hasLayer(tiles) || currentArea === "overview") return;
+          const hasTiles = [...document.querySelectorAll("#map .leaflet-tile")].some(img => img.naturalWidth > 0);
+          setRouteStatus("底图未加载，可切换图层或回到全程示意。", true, !hasTiles);
+        });
+      }
+      drawRoute();
+      allPlaces.forEach((place, index) => {
+        const scenic = place.type === "spot";
+        const label = scenic ? index + 1 : place.type === "hotel" ? "住" : "站";
+        const marker = L.marker([place.lat, place.lng], { icon: iconFor(place, label), title: place.name, alt: place.name }).addTo(map);
+        marker.bindPopup(`<strong>${place.name}</strong><br>${place.time}<br><a href="${amapUrl(place)}" target="_blank" rel="noopener">在高德地图中查找</a>`);
+        if (scenic) marker.on("click", () => selectSpot(place.id));
+        markers.set(place.id, marker);
+      });
+    }
+
+    function renderMapUnavailable() {
+      const mapEl = document.getElementById("map");
+      mapEl.classList.add("map-fallback");
+      mapEl.innerHTML = `<div>暂时无法加载在线底图。下方地点仍可点击，也可以返回全程示意图。<br><br><button class="action-link primary" type="button" onclick="changeArea(\'overview\')">查看全程示意</button></div>`;
+      setRouteStatus("", false, false);
+    }
+
+    function loadLeaflet() {
+      if (window.L) return Promise.resolve();
+      setRouteStatus("正在加载地图资源");
+      if (!document.querySelector('link[data-leaflet-css="true"]')) {
+        const css = document.createElement("link");
+        css.rel = "stylesheet";
+        css.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+        css.dataset.leafletCss = "true";
+        document.head.appendChild(css);
+      }
+      return new Promise((resolve, reject) => {
+        const script = document.createElement("script");
+        const timer = window.setTimeout(() => {
+          script.remove();
+          reject(new Error("leaflet load timeout"));
+        }, 8000);
+        script.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+        script.onload = () => {
+          window.clearTimeout(timer);
+          resolve();
+        };
+        script.onerror = () => {
+          window.clearTimeout(timer);
+          reject(new Error("leaflet load failed"));
+        };
+        document.head.appendChild(script);
+      });
+    }
+
+    function fitMapToArea() {
+      if (!map || currentArea === "overview") return;
+      const local = allPlaces.filter(place => place.area === currentArea);
+      map.fitBounds(local.map(place => [place.lat, place.lng]), { padding: [39, 48], maxZoom: 16, animate: false });
+    }
+
+    function usesSpotSheet() {
+      return window.matchMedia("(max-width: 980px)").matches;
+    }
+
+    function openSpotSheet() {
+      document.querySelector(".spot-panel")?.classList.add("open");
+      document.querySelector(".sheet-close")?.focus({ preventScroll: true });
+    }
+
+    function closeSpotSheet() {
+      document.querySelector(".spot-panel")?.classList.remove("open");
+    }
+
+    window.closeSpotSheet = closeSpotSheet;
+
+    function openImageLightbox(src, caption = "") {
+      if (!src) return;
+      const images = getSpotImages(currentSpot());
+      const index = images.findIndex((item) => item.src === src);
+      if (index >= 0) selectedImageIndex = index;
+      const lightbox = document.getElementById("imageLightbox");
+      lightbox.classList.add("open");
+      lightbox.querySelector(".lightbox-close").focus({ preventScroll: true });
+      document.body.style.overflow = "hidden";
+      renderLightboxImage(caption);
+    }
+
+    function closeImageLightbox(event) {
+      if (event && event.target.closest(".lightbox-image, .lightbox-video, .lightbox-nav, .lightbox-dots")) return;
+      const lightbox = document.getElementById("imageLightbox");
+      const image = document.getElementById("lightboxImage");
+      const video = document.getElementById("lightboxVideo");
+      lightbox.classList.remove("open", "has-multiple", "show-video", "attachment");
+      image.removeAttribute("src");
+      if (video) {
+        video.pause();
+        video.removeAttribute("src");
+        video.load();
+      }
+      document.body.style.overflow = "";
+    }
+
+    window.openImageLightbox = openImageLightbox;
+    window.closeImageLightbox = closeImageLightbox;
+
+    function getSpotImages(spot) {
+      const raw = Array.isArray(spot.images) && spot.images.length ? spot.images : [spot.image];
+      return raw.map((item) => typeof item === "string" ? { src: item } : item).filter((item) => item?.src);
+    }
+
+    function isVideoMedia(src = "") {
+      return /\.(mp4|webm|mov|m4v)(\?.*)?$/i.test(src);
+    }
+
+    function renderHeroMedia() {
+      const slot = document.getElementById("heroMediaSlot");
+      if (!slot || !heroMedia.src) return;
+      if (isVideoMedia(heroMedia.src)) {
+        slot.innerHTML = `<video class="hero-media is-video" autoplay muted loop playsinline preload="metadata" poster="${heroMedia.poster || ""}"><source src="${heroMedia.src}"></video>`;
+        return;
+      }
+      slot.innerHTML = `<img class="hero-media" src="${heroMedia.src}" alt="${heroMedia.alt || ""}">`;
+    }
+
+    function isVideoItem(item) {
+      return item?.type === "video" || isVideoMedia(item?.src);
+    }
+
+    function mediaCaption(item, spot, fallbackCaption = "") {
+      return item?.caption || fallbackCaption || displayName(spot);
+    }
+
+    function coverImageFor(spot, item) {
+      if (!isVideoItem(item)) return item?.src || spot.image;
+      return item?.poster || getSpotImages(spot).find((media) => !isVideoItem(media))?.src || spot.image;
+    }
+
+    function currentSpot() {
+      return spots.find((item) => item.id === selectedId) || spots[0];
+    }
+
+    function renderLightboxImage(fallbackCaption = "") {
+      const lightbox = document.getElementById("imageLightbox");
+      const imageEl = document.getElementById("lightboxImage");
+      const videoEl = document.getElementById("lightboxVideo");
+      const captionEl = document.getElementById("lightboxCaption");
+      const dots = document.getElementById("lightboxDots");
+      const spot = currentSpot();
+      const images = getSpotImages(spot);
+      const image = images[selectedImageIndex] || images[0];
+      if (!image || !lightbox || !imageEl || !videoEl || !captionEl || !dots) return;
+      selectedImageIndex = Math.max(0, Math.min(selectedImageIndex, images.length - 1));
+      const caption = mediaCaption(image, spot, fallbackCaption);
+      const videoMode = isVideoItem(image);
+      lightbox.classList.toggle("has-multiple", images.length > 1);
+      lightbox.classList.toggle("show-video", videoMode);
+      if (videoMode) {
+        imageEl.removeAttribute("src");
+        imageEl.alt = "";
+        videoEl.src = image.src;
+        videoEl.controls = true;
+        videoEl.playsInline = true;
+        videoEl.load();
+      } else {
+        videoEl.pause();
+        videoEl.removeAttribute("src");
+        videoEl.load();
+        imageEl.src = image.src;
+        imageEl.alt = caption || "景点图片";
+      }
+      captionEl.textContent = caption;
+      const touchTarget = videoMode ? videoEl : imageEl;
+      touchTarget.ontouchstart = (event) => {
+        lightboxTouchStartX = event.touches[0].clientX;
+      };
+      touchTarget.ontouchend = (event) => {
+        const delta = event.changedTouches[0].clientX - lightboxTouchStartX;
+        if (Math.abs(delta) > 42) shiftLightboxImage(delta < 0 ? 1 : -1, event);
+      };
+      dots.innerHTML = images.map((_, index) => `
+        <button class="lightbox-dot${index === selectedImageIndex ? " active" : ""}" type="button" aria-label="查看第 ${index + 1} 个放大媒体" onclick="setLightboxImage(${index}, event)"></button>
+      `).join("");
+    }
+
+    function renderSpotImageCarousel() {
+      const spot = currentSpot();
+      const images = getSpotImages(spot);
+      const image = images[selectedImageIndex] || images[0];
+      const wrap = document.getElementById("panelImageWrap");
+      const byline = document.getElementById("photoBy");
+      if (byline) {
+        byline.href = image.photoSource;
+        byline.textContent = image.caption + " · " + image.photoCredit;
+      }
+      const panelImage = document.getElementById("panelImage");
+      const dots = document.getElementById("panelImageDots");
+      if (!image) return;
+      selectedImageIndex = Math.max(0, Math.min(selectedImageIndex, images.length - 1));
+      const caption = mediaCaption(image, spot);
+      const videoMode = isVideoItem(image);
+      wrap.classList.toggle("has-multiple", images.length > 1);
+      panelImage.classList.toggle("has-video", videoMode);
+      panelImage.style.backgroundPosition = spot.id === "pagodas" ? "50% 18%" : "50% 50%";
+      panelImage.style.backgroundImage = videoMode ? "" : `url("${image.src}")`;
+      panelImage.innerHTML = videoMode
+        ? `<video class="panel-video" src="${image.src}" muted autoplay loop playsinline controls preload="metadata" aria-label="${caption}"></video>`
+        : "";
+      panelImage.setAttribute("role", "button");
+      panelImage.setAttribute("tabindex", "0");
+      panelImage.setAttribute("aria-label", videoMode ? `播放${displayName(spot)}视频` : `放大查看${displayName(spot)}图片`);
+      panelImage.onclick = (event) => {
+        if (videoMode && event.target.closest("video")) return;
+        openImageLightbox(image.src, caption);
+      };
+      panelImage.onkeydown = (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          openImageLightbox(image.src, caption);
+        }
+        if (document.getElementById("imageLightbox").classList.contains("open")) return;
+        if (event.key === "ArrowLeft") shiftSpotImage(-1);
+        if (event.key === "ArrowRight") shiftSpotImage(1);
+      };
+      panelImage.ontouchstart = (event) => {
+        touchStartX = event.touches[0].clientX;
+      };
+      panelImage.ontouchend = (event) => {
+        const delta = event.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(delta) > 42) shiftSpotImage(delta < 0 ? 1 : -1);
+      };
+      dots.innerHTML = images.map((_, index) => `
+        <button class="carousel-dot${index === selectedImageIndex ? " active" : ""}" type="button" aria-label="查看第 ${index + 1} 个媒体" onclick="setSpotImage(${index})"></button>
+      `).join("");
+    }
+
+    function setSpotImage(index, event) {
+      if (event) event.stopPropagation();
+      selectedImageIndex = index;
+      renderSpotImageCarousel();
+      renderRating();
+      if (document.getElementById("imageLightbox")?.classList.contains("open")) renderLightboxImage();
+    }
+
+    function shiftSpotImage(delta, event) {
+      if (event) event.stopPropagation();
+      const images = getSpotImages(currentSpot());
+      if (images.length <= 1) return;
+      selectedImageIndex = (selectedImageIndex + delta + images.length) % images.length;
+      renderSpotImageCarousel();
+      renderRating();
+      if (document.getElementById("imageLightbox")?.classList.contains("open")) renderLightboxImage();
+    }
+
+    function setLightboxImage(index, event) {
+      setSpotImage(index, event);
+    }
+
+    function shiftLightboxImage(delta, event) {
+      shiftSpotImage(delta, event);
+    }
+
+    window.setSpotImage = setSpotImage;
+    window.shiftSpotImage = shiftSpotImage;
+    window.setLightboxImage = setLightboxImage;
+    window.shiftLightboxImage = shiftLightboxImage;
+
+    function drawRoute() {
+      // 只连接计划中的停靠点，不将跨城动车和山间索道拟合成公路。
+      for (const leg of routeSegments) {
+        const points = leg.ids.map(id => allPlaces.find(place => place.id === id));
+        const line = points.map(place => [place.lat, place.lng]);
+        // 接机车从洱海南端绕行，避免在图上画成横穿湖面的路线。
+        if (leg.ids[0] === "dali_airport") line.splice(1, 0, [25.599, 100.265], [25.597, 100.215]);
+        const color = { rail: "#1e6a8c", walk: "#275745", cable: "#8c6430" }[leg.mode] || "#bc6339";
+        L.polyline(line, {color: "#fff", weight: 6, opacity: .75, interactive: false}).addTo(map);
+        L.polyline(line, {color, weight: 3, dashArray: leg.mode === "drive" ? "9 4" : "4 6", interactive: false}).addTo(map);
+      }
+    }
+
+    function ratingModel(spot) {
+      const labels = { nature: "自然", culture: "人文", weather: "天气依赖", stamina: "体力消耗" };
+      const score = Math.round((spot.ratings.nature + spot.ratings.culture + (10 - spot.ratings.weather * .35) + (10 - spot.ratings.stamina * .35)) / 4 * 10) / 10;
+      return { labels, score };
+    }
+
+    function renderRatingBars(spot) {
+      const { labels } = ratingModel(spot);
+      return Object.entries(spot.ratings).map(([key, value]) => `
+        <div class="bar-row">
+          <span>${labels[key]}</span>
+          <div class="bar"><span style="width:${value * 10}%"></span></div>
+          <strong>${value}</strong>
+        </div>
+      `).join("");
+    }
+
+    function renderPanelRating(spot) {
+      const { score } = ratingModel(spot);
+      return `
+        <div class="panel-rating">
+          <h4>行程参考评分 ${score} / 10</h4>
+          <p>主观参考。天气依赖和体力消耗越高，越需要预留余量。</p>
+          ${renderRatingBars(spot)}
+        </div>
+      `;
+    }
+
+    function renderSpotInsights(spot) {
+      const insight = spotInsights[spot.id];
+      if (!insight) return "";
+      return `
+        <div class="mini-card context"><h4>景观特色</h4><p>${insight.unique}</p></div>
+        <div class="mini-card context"><h4>背景 / 历史</h4><p>${insight.history}</p></div>
+      `;
+    }
+
+    function selectSpot(id, openSheet = true) {
+      const spot = spots.find((item) => item.id === id) || spots[0];
+      selectedId = spot.id;
+      selectedImageIndex = 0;
+      document.getElementById("panelBody").innerHTML = `
+        <div class="tag-row">
+        <span class="tag main">${spot.id === "erhai" ? "Day 4–5" : "Day " + spot.day}</span>
+        <span class="tag">${spot.time}</span>
+        <span class="tag">建议 ${spot.stay}</span>
+        </div>
+        <h3>${displayName(spot)}</h3>
+        <p class="panel-intro">${spot.intro}</p>
+        <div class="tag-row">${spot.features.map((item) => `<span class="tag">${item}</span>`).join("")}</div>
+        <div class="action-row">
+          <a class="action-link primary" href="${amapUrl(spot)}" target="_blank" rel="noopener">高德地图</a>
+          <a class="action-link" href="${appleMapsUrl(spot)}" target="_blank" rel="noopener">Apple 地图</a>
+        </div>
+        ${renderPanelRating(spot)}
+        <div class="detail-list">
+          <div class="mini-card"><h4>怎么玩</h4><p>${spot.play}</p></div>
+          <div class="mini-card"><h4>注意事项</h4><p>${spot.note}</p></div>
+          ${renderSpotInsights(spot)}
+          <a class="photo-by" id="photoBy" target="_blank" rel="noopener"></a>
+        </div>
+      `;
+      document.getElementById("panelBody").scrollTop = 0;
+      renderSpotImageCarousel();
+      highlightSpot();
+      renderRating();
+      if (usesSpotSheet() && openSheet) openSpotSheet();
+      if (map && currentArea !== "overview" && openSheet) map.panTo([spot.lat, spot.lng]);
+    }
+
+    function showFromDay(id) {
+      const spot = spots.find(item => item.id === id);
+      if (currentArea !== "overview" && currentArea !== spot.area) changeArea(spot.area);
+      selectSpot(id);
+      document.getElementById("ratingPanel").scrollTop = 0;
+    }
+
+    window.selectSpot = selectSpot;
+
+    function renderDays() {
+      document.getElementById("dayList").innerHTML = days.map((day) => `
+        <article class="card day-card${day.day === 1 ? " expanded" : ""}" id="day-${day.day}">
+          <div class="card-head">
+            <div>
+              <div class="card-title-row">
+                <h3>Day ${day.day} · ${day.title}</h3>
+                <span class="date-pill">路线参考</span>
+              </div>
+              <p>${day.transport}</p>
+            </div>
+            <button class="day-toggle" type="button" onclick="toggleDay(this)">${day.day === 1 ? "收起" : "展开"}</button>
+          </div>
+          <ul class="timeline">
+            ${day.timeline.map((item) => renderTimelineItem(item)).join("")}
+            ${day.attachment ? `<li><strong>随行备忘</strong><button type="button" onclick="showAttachment(${day.day})">${day.attachment.label} ↗</button></li>` : ""}
+          </ul>
+          ${renderDayAlerts(day)}
+          <div class="day-meta">
+            <div><span>住宿</span><strong>${day.base}</strong></div>
+            <div><span>日出</span><strong>${day.sunrise}</strong></div>
+            <div><span>日落</span><strong>${day.sunset}</strong></div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function renderDayJump() {
+      const jump = document.getElementById("dayJump");
+      if (!jump) return;
+      jump.innerHTML = days.map((day) => `
+        <button type="button" data-day="${day.day}" onclick="jumpToDay(${day.day})" aria-label="跳转到 Day ${day.day}">
+          <strong>D${day.day}</strong>
+          <span>路线</span>
+        </button>
+      `).join("");
+      setActiveDayJump(days.find((day) => day.day === 1)?.day ?? days[0]?.day);
+    }
+
+    function setActiveDayJump(dayNumber) {
+      document.querySelectorAll("#dayJump button").forEach((button) => {
+        button.classList.toggle("active", Number(button.dataset.day) === dayNumber);
+      });
+    }
+
+    function renderStaySections() {
+      const staySection = document.getElementById("stay-section");
+      const stayNav = document.querySelector('.nav a[href="#stay-section"]');
+      const nav = document.querySelector(".nav");
+      if (!Array.isArray(staySections) || !staySections.length) {
+        staySection?.remove();
+        stayNav?.remove();
+        nav?.classList.add("compact");
+        return;
+      }
+
+      document.getElementById("stayJump").innerHTML = staySections.map((section, index) => `
+        <a class="${index === 0 ? "active" : ""}" href="#${escapeHtml(section.id)}" data-stay="${escapeHtml(section.id)}" aria-label="跳转到${escapeHtml(section.title)}住宿">
+          <strong>${escapeHtml(section.label || section.title?.slice(0, 3) || "住")}</strong>
+          <span>${escapeHtml(section.dateLabel || "")}</span>
+        </a>
+      `).join("");
+
+      document.getElementById("stayCities").innerHTML = staySections.map((section) => `
+        <div class="stay-city" id="${escapeHtml(section.id)}">
+          <h3 class="stay-city-title">${escapeHtml(section.title)}</h3>
+          ${section.lead ? `<p class="lead">${textToHtml(section.lead)}</p>` : ""}
+          ${(section.notices || []).map(renderStayNotice).join("")}
+          <div class="stay-grid">
+            ${(section.cards || []).map(renderStayCard).join("")}
+          </div>
+        </div>
+      `).join("");
+
+      initStayJump();
+    }
+
+    function renderStayNotice(notice) {
+      if (typeof notice === "string") return `<div class="notice">${textToHtml(notice)}</div>`;
+      const title = notice.title ? `<strong>${escapeHtml(notice.title)}：</strong>` : "";
+      return `<div class="notice">${title}${textToHtml(notice.text || "")}</div>`;
+    }
+
+    function renderStayTag(tag) {
+      const data = typeof tag === "string" ? { text: tag } : tag;
+      const style = data.style ? ` ${escapeHtml(data.style)}` : "";
+      return `<span class="tag${style}">${escapeHtml(data.text || "")}</span>`;
+    }
+
+    function renderStayCard(card) {
+      const classes = ["stay-card"];
+      if (card.recommended) classes.push("recommended");
+      if (card.selected) classes.push("selected");
+      const image = card.image ? `
+        <figure class="stay-cover">
+          <img src="${escapeHtml(card.image)}" alt="${escapeHtml(card.imageAlt || `${card.name}房源图片`)}" loading="lazy">
+          ${card.imageCaption ? `<figcaption>${escapeHtml(card.imageCaption)}</figcaption>` : ""}
+        </figure>` : "";
+      const score = card.score ? `<span class="stay-score">${escapeHtml(card.score)}</span>` : "";
+      const price = card.price ? `<div class="stay-price"><strong>${escapeHtml(card.price)}</strong><span>${escapeHtml(card.priceNote || "")}</span></div>` : "";
+      const tags = (card.tags || []).length ? `<div class="tag-row">${card.tags.map(renderStayTag).join("")}</div>` : "";
+      const details = (card.details || []).length ? `
+        <dl class="stay-details">
+          ${card.details.map((detail) => `<div><dt>${escapeHtml(detail.label)}</dt><dd>${textToHtml(detail.value)}</dd></div>`).join("")}
+        </dl>` : "";
+      const note = card.note ? `<p class="stay-note${card.warning ? " warning" : ""}">${textToHtml(card.note)}</p>` : "";
+      const hotel = hotels.find(place => place.id === card.placeId);
+      const action = `<div class="action-row">
+        <a class="action-link primary" href="${amapUrl(hotel)}" target="_blank" rel="noopener">高德地图</a>
+        <a class="action-link" href="${escapeHtml(card.url)}" target="_blank" rel="noopener">${card.actionLabel}</a>
+      </div>`;
+      return `
+        <article class="${classes.join(" ")}">
+          ${image}
+          <div class="stay-head">
+            <div><p class="stay-rank">${escapeHtml(card.rank || "")}</p><h3>${escapeHtml(card.name)}</h3></div>
+            ${score}
+          </div>
+          ${price}
+          ${tags}
+          ${details}
+          ${note}
+          ${action}
+        </article>
+      `;
+    }
+
+    function setActiveStayJump(stayId) {
+      document.querySelectorAll("#stayJump a").forEach((link) => {
+        const active = link.dataset.stay === stayId;
+        link.classList.toggle("active", active);
+        if (active) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+    }
+
+    function initStayJump() {
+      const links = [...document.querySelectorAll("#stayJump a")];
+      const sections = links
+        .map((link) => document.getElementById(link.dataset.stay))
+        .filter(Boolean);
+      if (!links.length || !sections.length) return;
+
+      links.forEach((link) => {
+        link.addEventListener("click", () => setActiveStayJump(link.dataset.stay));
+      });
+
+      let ticking = false;
+      const syncActiveStay = () => {
+        const activeSection = [...sections].reverse().find((section) => section.getBoundingClientRect().top <= 150) || sections[0];
+        setActiveStayJump(activeSection.id);
+        ticking = false;
+      };
+      const requestStaySync = () => {
+        if (ticking) return;
+        ticking = true;
+        window.requestAnimationFrame(syncActiveStay);
+      };
+
+      window.addEventListener("scroll", requestStaySync, { passive: true });
+      window.addEventListener("resize", requestStaySync);
+      syncActiveStay();
+    }
+
+    function jumpToDay(dayNumber) {
+      const card = document.getElementById(`day-${dayNumber}`);
+      if (!card) return;
+      card.classList.add("expanded");
+      const toggle = card.querySelector(".day-toggle");
+      if (toggle) toggle.textContent = "收起";
+      setActiveDayJump(dayNumber);
+      card.scrollIntoView({ block: "start" });
+    }
+
+    window.jumpToDay = jumpToDay;
+
+    function toggleDay(button) {
+      const card = button.closest(".day-card");
+      if (!card) return;
+      card.classList.toggle("expanded");
+      button.textContent = card.classList.contains("expanded") ? "收起" : "展开";
+    }
+
+    window.toggleDay = toggleDay;
+
+    function renderDayAlerts(day) {
+      if (!day.alerts?.length) return "";
+      return `<div class="alert-strip">${day.alerts.map((alert) => `<span class="alert-chip">${alert}</span>`).join("")}</div>`;
+    }
+
+    function renderTimelineItem(item) {
+      const placeId = item[2];
+      const text = placeId
+        ? `<button type="button" onclick="showFromDay('${placeId}')">${item[1]}</button>`
+        : `<span>${item[1]}</span>`;
+      return `<li><strong>${item[0]}</strong>${text}</li>`;
+    }
+
+    function renderFood() {
+      document.getElementById("foodGrid").innerHTML = foods.map((food) => `
+        <article class="food-card">
+          <span class="tag">${food.area}</span>
+          <h3>${food.title}</h3>
+          <p>${food.text}</p>
+          <div class="tag-row"><span class="tag">${food.type}</span><span class="tag">${food.budget}</span></div>
+        </article>
+      `).join("");
+    }
+
+    function renderPrep() {
+      const grid = document.getElementById("prepGrid");
+      const key = "amber.dali-kunming-public.prep";
+      let checked = [];
+      try { checked = JSON.parse(localStorage.getItem(key) || "[]"); } catch {}
+      grid.innerHTML = prep.map(group => `
+        <article class="prep-card">
+          <h3>${group.title}</h3>
+          <ul>${group.items.map(item => `<li><label><input type="checkbox" value="${escapeHtml(item)}" ${checked.includes(item) ? "checked" : ""}><span>${escapeHtml(item)}</span></label></li>`).join("")}</ul>
+        </article>
+      `).join("");
+      function updateProgress() {
+        const done = [...grid.querySelectorAll("input:checked")].map(input => input.value);
+        const progress = document.getElementById("progress");
+        progress.textContent = ` 已完成 ${done.length} / ${grid.querySelectorAll("input").length}`;
+        try { localStorage.setItem(key, JSON.stringify(done)); }
+        catch { progress.textContent += "（仅本次有效）"; }
+      }
+      grid.addEventListener("change", updateProgress);
+      updateProgress();
+    }
+
+    function populateTransport() {
+      const legs = [
+        ["飞机","大理凤仪机场 / 古城","提前查询航班、机场交通及票务。"],
+        ["大巴","大理古城 ⇄ 沙溪","核对车票及上车点，留足返程时间。"],
+        ["动车","大理站 → 昆明南站","以出行日期的车次、票价及站点为准。"],
+        ["机场交通","昆明市区 → 长水机场","依据返程安排给交通和值机留出余量。"]
+      ];
+      const select = document.getElementById("legSelect");
+      function showLeg() {
+        const [hours, route, note] = legs[select.selectedIndex];
+        document.getElementById("estimateBox").innerHTML = `<strong>${hours}</strong><span>${route}</span><p>${note}</p>`;
+      }
+      select.addEventListener("change", showLeg);
+      showLeg();
+    }
+
+    function renderCredits() {
+      const links = spots.flatMap(spot => {
+        const photos = spot.images.map(img => `<a href="${img.photoSource}" target="_blank" rel="noopener">${img.caption} · ${img.photoCredit}</a>`);
+        const source = `<a href="${spot.infoSource}" target="_blank" rel="noopener">${spot.name}资料</a>`;
+        const position = spot.locationSource ? ` · <a href="${spot.locationSource}" target="_blank" rel="noopener">位置</a>` : "";
+        return [`<li>${source}${position}　${photos.join(" / ")}</li>`];
+      });
+      links.push(`<li>交通点位　${stops.map(stop => `<a href="${stop.source}" target="_blank" rel="noopener">${stop.name}</a>`).join(" / ")}</li>`);
+      links.push('<li>封面为洱海日出，摄影来源见洱海条目。</li>');
+      const licenses = ["by-sa/2.0","by-sa/3.0","by/3.0","by-sa/4.0"];
+      links.push(`<li>图片许可　${licenses.map(id => `<a href="https://creativecommons.org/licenses/${id}/" target="_blank" rel="noopener">CC ${id.replace("/", " ").toUpperCase()}</a>`).join(" / ")}。其余照片版权归原作者或平台。</li>`);
+      document.getElementById("credits").innerHTML = links.join("");
+    }
+
+    function renderRating() {
+      const spot = spots.find((item) => item.id === selectedId) || spots[0];
+      const image = getSpotImages(spot)[selectedImageIndex] || getSpotImages(spot)[0] || { src: spot.image };
+      const videoMode = isVideoItem(image);
+      const coverImage = coverImageFor(spot, image);
+      const caption = mediaCaption(image, spot);
+      const { score } = ratingModel(spot);
+      const ratingPanel = document.getElementById("ratingPanel");
+      ratingPanel.innerHTML = `
+        <div class="rating-image${videoMode ? " has-video" : ""}" role="button" tabindex="0" aria-label="${videoMode ? `播放${displayName(spot)}视频` : `放大查看${displayName(spot)}图片`}" style="background-image:url('${coverImage}')"></div>
+        <h3>${displayName(spot)}</h3>
+        <p>${spot.intro}</p>
+        <div class="tag-row">${spot.features.slice(0, 3).map((item) => `<span class="tag">${item}</span>`).join("")}</div>
+        <p>行程参考评分 ${score} / 10 · 天气依赖与体力消耗越高，越需预留余量。</p>
+        ${renderRatingBars(spot)}
+      `;
+      const ratingImage = ratingPanel.querySelector(".rating-image");
+      ratingImage.onclick = () => openImageLightbox(image.src, caption);
+      ratingImage.onkeydown = (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          openImageLightbox(image.src, caption);
+        }
+      };
+    }
+
+    function showAttachment(dayNumber) {
+      const ref = days.find(day => day.day === dayNumber).attachment;
+      const box = document.getElementById("imageLightbox");
+      box.classList.add("open", "attachment");
+      const img = document.getElementById("lightboxImage");
+      img.src = ref.src;
+      img.alt = ref.alt;
+      img.ontouchstart = img.ontouchend = null;
+      document.getElementById("lightboxCaption").textContent = ref.alt;
+      document.body.style.overflow = "hidden";
+      box.querySelector(".lightbox-close").focus({ preventScroll: true });
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderHeroMedia();
+      renderDays();
+      renderDayJump();
+      renderStaySections();
+      renderFood();
+      renderPrep();
+      populateTransport();
+      initAtlas();
+      renderCredits();
+      selectSpot(selectedId, false);
+      const sections = [...document.querySelectorAll("main > section")];
+      function activeSection() {
+        const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 6;
+        const current = atBottom ? sections.at(-1) : sections.filter(section => section.getBoundingClientRect().top <= window.innerHeight * .32).pop() || sections[0];
+        document.querySelectorAll(".nav a").forEach(link => link.classList.toggle("active", link.hash === "#" + current.id));
+        if (current.id === "itinerary-section") {
+          const day = [...document.querySelectorAll(".day-card")].filter(card => card.getBoundingClientRect().top < 180).pop();
+          setActiveDayJump(day ? Number(day.id.slice(4)) : 1);
+        }
+      }
+      activeSection();
+      window.addEventListener("scroll", activeSection, { passive: true });
+      document.querySelectorAll(".nav a").forEach((link) => {
+        link.addEventListener("click", closeSpotSheet);
+      });
+      window.addEventListener("resize", () => {
+        if (!usesSpotSheet()) closeSpotSheet();
+        if (!map || currentArea === "overview") return;
+        window.clearTimeout(window.__mapResizeTimer);
+        window.__mapResizeTimer = window.setTimeout(() => {
+          map.invalidateSize();
+          fitMapToArea();
+        }, 180);
+      });
+      document.addEventListener("keydown", (event) => {
+        const lightboxOpen = document.getElementById("imageLightbox")?.classList.contains("open");
+        if (event.key === "Escape") {
+          if (lightboxOpen) closeImageLightbox();
+          else closeSpotSheet();
+          return;
+        }
+        if (!lightboxOpen || document.getElementById("imageLightbox").classList.contains("attachment")) return;
+        if (event.key === "ArrowLeft") shiftLightboxImage(-1, event);
+        if (event.key === "ArrowRight") shiftLightboxImage(1, event);
+      });
+    });
+  </script>
+</body>
+</html>
